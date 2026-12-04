@@ -21,16 +21,16 @@
       "Type": "normal",
       "Category": "physical",
       "Power": 15,
-      "Accuracy": 85,
-      "PP": 10
+      "Accuracy": 100,
+      "PP": 25
     },
     {
       "Name": "comet-punch",
       "Type": "rock",
       "Category": "physical",
-      "Power": 18,
-      "Accuracy": 85,
-      "PP": 15
+      "Power": 23,
+      "Accuracy": 100,
+      "PP": 25
     },
     {
       "Name": "mega-punch",
@@ -44,7 +44,7 @@
       "Name": "pay-day",
       "Type": "normal",
       "Category": "physical",
-      "Power": 40,
+      "Power": 55,
       "Accuracy": 100,
       "PP": 20
     },
@@ -100,9 +100,9 @@
       "Name": "razor-wind",
       "Type": "normal",
       "Category": "special",
-      "Power": 80,
+      "Power": 120,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "swords-dance",
@@ -110,13 +110,13 @@
       "Category": "status",
       "Power": 0,
       "Accuracy": 0,
-      "PP": 20
+      "PP": 30
     },
     {
       "Name": "cut",
       "Type": "bug",
       "Category": "physical",
-      "Power": 50,
+      "Power": 55,
       "Accuracy": 95,
       "PP": 30
     },
@@ -165,14 +165,14 @@
       "Type": "normal",
       "Category": "physical",
       "Power": 80,
-      "Accuracy": 75,
+      "Accuracy": 80,
       "PP": 20
     },
     {
       "Name": "vine-whip",
       "Type": "grass",
       "Category": "physical",
-      "Power": 45,
+      "Power": 40,
       "Accuracy": 100,
       "PP": 25
     },
@@ -197,23 +197,23 @@
       "Type": "normal",
       "Category": "physical",
       "Power": 120,
-      "Accuracy": 75,
-      "PP": 5
+      "Accuracy": 80,
+      "PP": 10
     },
     {
       "Name": "jump-kick",
       "Type": "fighting",
       "Category": "physical",
-      "Power": 100,
+      "Power": 80,
       "Accuracy": 95,
-      "PP": 10
+      "PP": 25
     },
     {
       "Name": "rolling-kick",
       "Type": "fighting",
       "Category": "physical",
       "Power": 60,
-      "Accuracy": 85,
+      "Accuracy": 100,
       "PP": 15
     },
     {
@@ -244,8 +244,8 @@
       "Name": "fury-attack",
       "Type": "normal",
       "Category": "physical",
-      "Power": 15,
-      "Accuracy": 85,
+      "Power": 18,
+      "Accuracy": 95,
       "PP": 20
     },
     {
@@ -260,8 +260,8 @@
       "Name": "tackle",
       "Type": "normal",
       "Category": "physical",
-      "Power": 40,
-      "Accuracy": 100,
+      "Power": 35,
+      "Accuracy": 95,
       "PP": 35
     },
     {
@@ -276,7 +276,7 @@
       "Name": "wrap",
       "Type": "normal",
       "Category": "physical",
-      "Power": 15,
+      "Power": 30,
       "Accuracy": 90,
       "PP": 20
     },
@@ -284,17 +284,17 @@
       "Name": "take-down",
       "Type": "normal",
       "Category": "physical",
-      "Power": 90,
-      "Accuracy": 85,
+      "Power": 95,
+      "Accuracy": 95,
       "PP": 20
     },
     {
       "Name": "thrash",
       "Type": "normal",
       "Category": "physical",
-      "Power": 120,
+      "Power": 90,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 20
     },
     {
       "Name": "double-edge",
@@ -316,7 +316,7 @@
       "Name": "poison-sting",
       "Type": "poison",
       "Category": "physical",
-      "Power": 15,
+      "Power": 30,
       "Accuracy": 100,
       "PP": 35
     },
@@ -324,7 +324,7 @@
       "Name": "twineedle",
       "Type": "bug",
       "Category": "physical",
-      "Power": 25,
+      "Power": 40,
       "Accuracy": 100,
       "PP": 20
     },
@@ -332,9 +332,9 @@
       "Name": "pin-missile",
       "Type": "bug",
       "Category": "physical",
-      "Power": 25,
-      "Accuracy": 95,
-      "PP": 20
+      "Power": 20,
+      "Accuracy": 100,
+      "PP": 30
     },
     {
       "Name": "leer",
@@ -381,15 +381,15 @@
       "Type": "normal",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 55,
+      "Accuracy": 65,
       "PP": 20
     },
     {
       "Name": "sonic-boom",
       "Type": "normal",
       "Category": "special",
-      "Power": 0,
-      "Accuracy": 90,
+      "Power": 20,
+      "Accuracy": 100,
       "PP": 20
     },
     {
@@ -397,14 +397,14 @@
       "Type": "normal",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 100,
+      "Accuracy": 75,
       "PP": 20
     },
     {
       "Name": "acid",
       "Type": "poison",
       "Category": "special",
-      "Power": 40,
+      "Power": 50,
       "Accuracy": 100,
       "PP": 30
     },
@@ -420,7 +420,7 @@
       "Name": "flamethrower",
       "Type": "fire",
       "Category": "special",
-      "Power": 90,
+      "Power": 95,
       "Accuracy": 100,
       "PP": 15
     },
@@ -444,15 +444,15 @@
       "Name": "hydro-pump",
       "Type": "water",
       "Category": "special",
-      "Power": 110,
+      "Power": 120,
       "Accuracy": 80,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "surf",
       "Type": "water",
       "Category": "special",
-      "Power": 90,
+      "Power": 95,
       "Accuracy": 100,
       "PP": 15
     },
@@ -460,16 +460,16 @@
       "Name": "ice-beam",
       "Type": "ice",
       "Category": "special",
-      "Power": 90,
+      "Power": 95,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "blizzard",
       "Type": "ice",
       "Category": "special",
-      "Power": 110,
-      "Accuracy": 70,
+      "Power": 120,
+      "Accuracy": 85,
       "PP": 5
     },
     {
@@ -524,15 +524,15 @@
       "Name": "submission",
       "Type": "fighting",
       "Category": "physical",
-      "Power": 80,
-      "Accuracy": 80,
-      "PP": 20
+      "Power": 90,
+      "Accuracy": 100,
+      "PP": 25
     },
     {
       "Name": "low-kick",
       "Type": "fighting",
       "Category": "physical",
-      "Power": 0,
+      "Power": 50,
       "Accuracy": 100,
       "PP": 20
     },
@@ -574,7 +574,7 @@
       "Category": "special",
       "Power": 40,
       "Accuracy": 100,
-      "PP": 15
+      "PP": 20
     },
     {
       "Name": "leech-seed",
@@ -590,7 +590,7 @@
       "Category": "status",
       "Power": 0,
       "Accuracy": 0,
-      "PP": 20
+      "PP": 40
     },
     {
       "Name": "razor-leaf",
@@ -613,7 +613,7 @@
       "Type": "poison",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 75,
+      "Accuracy": 90,
       "PP": 35
     },
     {
@@ -636,9 +636,9 @@
       "Name": "petal-dance",
       "Type": "grass",
       "Category": "special",
-      "Power": 120,
+      "Power": 90,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 20
     },
     {
       "Name": "string-shot",
@@ -652,7 +652,7 @@
       "Name": "dragon-rage",
       "Type": "dragon",
       "Category": "special",
-      "Power": 0,
+      "Power": 40,
       "Accuracy": 100,
       "PP": 10
     },
@@ -660,8 +660,8 @@
       "Name": "fire-spin",
       "Type": "fire",
       "Category": "special",
-      "Power": 35,
-      "Accuracy": 85,
+      "Power": 30,
+      "Accuracy": 100,
       "PP": 15
     },
     {
@@ -676,7 +676,7 @@
       "Name": "thunderbolt",
       "Type": "electric",
       "Category": "special",
-      "Power": 90,
+      "Power": 95,
       "Accuracy": 100,
       "PP": 15
     },
@@ -685,14 +685,14 @@
       "Type": "electric",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 90,
+      "Accuracy": 100,
       "PP": 20
     },
     {
       "Name": "thunder",
       "Type": "electric",
       "Category": "special",
-      "Power": 110,
+      "Power": 120,
       "Accuracy": 70,
       "PP": 10
     },
@@ -701,8 +701,8 @@
       "Type": "rock",
       "Category": "physical",
       "Power": 50,
-      "Accuracy": 90,
-      "PP": 15
+      "Accuracy": 95,
+      "PP": 25
     },
     {
       "Name": "earthquake",
@@ -724,16 +724,16 @@
       "Name": "dig",
       "Type": "ground",
       "Category": "physical",
-      "Power": 80,
+      "Power": 70,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 20
     },
     {
       "Name": "toxic",
       "Type": "poison",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 90,
+      "Accuracy": 85,
       "PP": 10
     },
     {
@@ -750,7 +750,7 @@
       "Category": "special",
       "Power": 90,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "hypnosis",
@@ -788,7 +788,7 @@
       "Name": "rage",
       "Type": "normal",
       "Category": "physical",
-      "Power": 20,
+      "Power": 40,
       "Accuracy": 100,
       "PP": 20
     },
@@ -854,7 +854,7 @@
       "Category": "status",
       "Power": 0,
       "Accuracy": 0,
-      "PP": 10
+      "PP": 20
     },
     {
       "Name": "smokescreen",
@@ -894,7 +894,7 @@
       "Category": "status",
       "Power": 0,
       "Accuracy": 0,
-      "PP": 20
+      "PP": 30
     },
     {
       "Name": "light-screen",
@@ -965,7 +965,7 @@
       "Type": "grass",
       "Category": "physical",
       "Power": 100,
-      "Accuracy": 75,
+      "Accuracy": 90,
       "PP": 10
     },
     {
@@ -980,8 +980,8 @@
       "Name": "smog",
       "Type": "poison",
       "Category": "special",
-      "Power": 30,
-      "Accuracy": 70,
+      "Power": 25,
+      "Accuracy": 100,
       "PP": 20
     },
     {
@@ -997,14 +997,14 @@
       "Type": "ground",
       "Category": "physical",
       "Power": 65,
-      "Accuracy": 85,
+      "Accuracy": 100,
       "PP": 20
     },
     {
       "Name": "fire-blast",
       "Type": "fire",
       "Category": "special",
-      "Power": 110,
+      "Power": 120,
       "Accuracy": 85,
       "PP": 5
     },
@@ -1012,7 +1012,7 @@
       "Name": "waterfall",
       "Type": "water",
       "Category": "physical",
-      "Power": 80,
+      "Power": 70,
       "Accuracy": 100,
       "PP": 15
     },
@@ -1021,8 +1021,8 @@
       "Type": "water",
       "Category": "physical",
       "Power": 35,
-      "Accuracy": 85,
-      "PP": 15
+      "Accuracy": 100,
+      "PP": 10
     },
     {
       "Name": "swift",
@@ -1036,15 +1036,15 @@
       "Name": "skull-bash",
       "Type": "normal",
       "Category": "physical",
-      "Power": 130,
+      "Power": 100,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "spike-cannon",
       "Type": "steel",
       "Category": "physical",
-      "Power": 20,
+      "Power": 22,
       "Accuracy": 100,
       "PP": 15
     },
@@ -1052,7 +1052,7 @@
       "Name": "constrict",
       "Type": "normal",
       "Category": "physical",
-      "Power": 10,
+      "Power": 40,
       "Accuracy": 100,
       "PP": 35
     },
@@ -1093,7 +1093,7 @@
       "Type": "normal",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 100,
+      "Accuracy": 90,
       "PP": 30
     },
     {
@@ -1109,24 +1109,24 @@
       "Type": "poison",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 90,
+      "Accuracy": 85,
       "PP": 40
     },
     {
       "Name": "barrage",
       "Type": "normal",
       "Category": "physical",
-      "Power": 15,
-      "Accuracy": 85,
+      "Power": 20,
+      "Accuracy": 100,
       "PP": 20
     },
     {
       "Name": "leech-life",
       "Type": "bug",
       "Category": "physical",
-      "Power": 80,
+      "Power": 40,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 25
     },
     {
       "Name": "lovely-kiss",
@@ -1140,9 +1140,9 @@
       "Name": "sky-attack",
       "Type": "flying",
       "Category": "physical",
-      "Power": 140,
-      "Accuracy": 90,
-      "PP": 5
+      "Power": 120,
+      "Accuracy": 85,
+      "PP": 10
     },
     {
       "Name": "transform",
@@ -1156,7 +1156,7 @@
       "Name": "bubble",
       "Type": "water",
       "Category": "special",
-      "Power": 40,
+      "Power": 20,
       "Accuracy": 100,
       "PP": 30
     },
@@ -1166,7 +1166,7 @@
       "Category": "physical",
       "Power": 70,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 20
     },
     {
       "Name": "spore",
@@ -1181,15 +1181,15 @@
       "Type": "normal",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 100,
-      "PP": 20
+      "Accuracy": 90,
+      "PP": 10
     },
     {
       "Name": "psywave",
       "Type": "psychic",
       "Category": "special",
       "Power": 0,
-      "Accuracy": 100,
+      "Accuracy": 95,
       "PP": 15
     },
     {
@@ -1206,15 +1206,15 @@
       "Category": "status",
       "Power": 0,
       "Accuracy": 0,
-      "PP": 20
+      "PP": 40
     },
     {
       "Name": "crabhammer",
       "Type": "water",
       "Category": "physical",
-      "Power": 100,
-      "Accuracy": 90,
-      "PP": 10
+      "Power": 110,
+      "Accuracy": 100,
+      "PP": 15
     },
     {
       "Name": "explosion",
@@ -1228,17 +1228,17 @@
       "Name": "fury-swipes",
       "Type": "normal",
       "Category": "physical",
-      "Power": 18,
-      "Accuracy": 80,
-      "PP": 15
+      "Power": 20,
+      "Accuracy": 90,
+      "PP": 20
     },
     {
       "Name": "bonemerang",
       "Type": "ground",
       "Category": "physical",
       "Power": 50,
-      "Accuracy": 90,
-      "PP": 10
+      "Accuracy": 95,
+      "PP": 20
     },
     {
       "Name": "rest",
@@ -1252,9 +1252,9 @@
       "Name": "rock-slide",
       "Type": "rock",
       "Category": "physical",
-      "Power": 75,
+      "Power": 80,
       "Accuracy": 90,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "hyper-fang",
@@ -1284,9 +1284,9 @@
       "Name": "tri-attack",
       "Type": "normal",
       "Category": "special",
-      "Power": 80,
+      "Power": 85,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "super-fang",
@@ -1332,17 +1332,17 @@
       "Name": "triple-kick",
       "Type": "fighting",
       "Category": "physical",
-      "Power": 10,
-      "Accuracy": 90,
-      "PP": 10
+      "Power": 20,
+      "Accuracy": 100,
+      "PP": 15
     },
     {
       "Name": "thief",
       "Type": "dark",
       "Category": "physical",
-      "Power": 60,
+      "Power": 40,
       "Accuracy": 100,
-      "PP": 25
+      "PP": 15
     },
     {
       "Name": "spider-web",
@@ -1372,7 +1372,7 @@
       "Name": "flame-wheel",
       "Type": "fire",
       "Category": "physical",
-      "Power": 60,
+      "Power": 65,
       "Accuracy": 100,
       "PP": 25
     },
@@ -1380,7 +1380,7 @@
       "Name": "snore",
       "Type": "normal",
       "Category": "special",
-      "Power": 50,
+      "Power": 40,
       "Accuracy": 100,
       "PP": 15
     },
@@ -1414,14 +1414,14 @@
       "Category": "special",
       "Power": 100,
       "Accuracy": 95,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "cotton-spore",
       "Type": "grass",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 100,
+      "Accuracy": 85,
       "PP": 40
     },
     {
@@ -1460,7 +1460,7 @@
       "Name": "mach-punch",
       "Type": "fighting",
       "Category": "physical",
-      "Power": 40,
+      "Power": 50,
       "Accuracy": 100,
       "PP": 30
     },
@@ -1469,7 +1469,7 @@
       "Type": "normal",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 100,
+      "Accuracy": 90,
       "PP": 10
     },
     {
@@ -1502,7 +1502,7 @@
       "Category": "special",
       "Power": 90,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "mud-slap",
@@ -1510,15 +1510,15 @@
       "Category": "special",
       "Power": 20,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "octazooka",
       "Type": "water",
       "Category": "special",
       "Power": 65,
-      "Accuracy": 85,
-      "PP": 10
+      "Accuracy": 100,
+      "PP": 15
     },
     {
       "Name": "spikes",
@@ -1532,7 +1532,7 @@
       "Name": "zap-cannon",
       "Type": "electric",
       "Category": "special",
-      "Power": 120,
+      "Power": 100,
       "Accuracy": 50,
       "PP": 5
     },
@@ -1564,9 +1564,9 @@
       "Name": "icy-wind",
       "Type": "ice",
       "Category": "special",
-      "Power": 55,
-      "Accuracy": 95,
-      "PP": 15
+      "Power": 65,
+      "Accuracy": 100,
+      "PP": 20
     },
     {
       "Name": "detect",
@@ -1581,8 +1581,8 @@
       "Type": "ground",
       "Category": "physical",
       "Power": 25,
-      "Accuracy": 90,
-      "PP": 10
+      "Accuracy": 100,
+      "PP": 20
     },
     {
       "Name": "lock-on",
@@ -1596,9 +1596,9 @@
       "Name": "outrage",
       "Type": "dragon",
       "Category": "physical",
-      "Power": 120,
+      "Power": 110,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "sandstorm",
@@ -1614,7 +1614,7 @@
       "Category": "special",
       "Power": 75,
       "Accuracy": 100,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "endure",
@@ -1644,7 +1644,7 @@
       "Name": "false-swipe",
       "Type": "normal",
       "Category": "physical",
-      "Power": 40,
+      "Power": 55,
       "Accuracy": 100,
       "PP": 40
     },
@@ -1653,7 +1653,7 @@
       "Type": "normal",
       "Category": "status",
       "Power": 0,
-      "Accuracy": 85,
+      "Accuracy": 90,
       "PP": 15
     },
     {
@@ -1662,7 +1662,7 @@
       "Category": "status",
       "Power": 0,
       "Accuracy": 0,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "spark",
@@ -1676,7 +1676,7 @@
       "Name": "fury-cutter",
       "Type": "bug",
       "Category": "physical",
-      "Power": 40,
+      "Power": 20,
       "Accuracy": 95,
       "PP": 20
     },
@@ -1685,7 +1685,7 @@
       "Type": "steel",
       "Category": "physical",
       "Power": 70,
-      "Accuracy": 90,
+      "Accuracy": 100,
       "PP": 25
     },
     {
@@ -1766,7 +1766,7 @@
       "Category": "physical",
       "Power": 100,
       "Accuracy": 95,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "magnitude",
@@ -1782,7 +1782,7 @@
       "Category": "physical",
       "Power": 100,
       "Accuracy": 50,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "megahorn",
@@ -1796,7 +1796,7 @@
       "Name": "dragon-breath",
       "Type": "dragon",
       "Category": "special",
-      "Power": 60,
+      "Power": 80,
       "Accuracy": 100,
       "PP": 20
     },
@@ -1845,15 +1845,15 @@
       "Type": "steel",
       "Category": "physical",
       "Power": 100,
-      "Accuracy": 75,
+      "Accuracy": 90,
       "PP": 15
     },
     {
       "Name": "metal-claw",
       "Type": "steel",
       "Category": "physical",
-      "Power": 50,
-      "Accuracy": 95,
+      "Power": 55,
+      "Accuracy": 100,
       "PP": 35
     },
     {
@@ -1901,14 +1901,14 @@
       "Type": "fighting",
       "Category": "physical",
       "Power": 100,
-      "Accuracy": 80,
-      "PP": 5
+      "Accuracy": 85,
+      "PP": 10
     },
     {
       "Name": "twister",
       "Type": "dragon",
       "Category": "special",
-      "Power": 40,
+      "Power": 50,
       "Accuracy": 100,
       "PP": 20
     },
@@ -1918,7 +1918,7 @@
       "Category": "status",
       "Power": 0,
       "Accuracy": 0,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "sunny-day",
@@ -1926,7 +1926,7 @@
       "Category": "status",
       "Power": 0,
       "Accuracy": 0,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "crunch",
@@ -1958,7 +1958,7 @@
       "Category": "physical",
       "Power": 80,
       "Accuracy": 100,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "ancient-power",
@@ -1966,7 +1966,7 @@
       "Category": "special",
       "Power": 60,
       "Accuracy": 100,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "shadow-ball",
@@ -1981,14 +1981,14 @@
       "Type": "psychic",
       "Category": "special",
       "Power": 120,
-      "Accuracy": 100,
-      "PP": 10
+      "Accuracy": 90,
+      "PP": 15
     },
     {
       "Name": "rock-smash",
       "Type": "fighting",
       "Category": "physical",
-      "Power": 40,
+      "Power": 60,
       "Accuracy": 100,
       "PP": 15
     },
@@ -1996,15 +1996,15 @@
       "Name": "whirlpool",
       "Type": "water",
       "Category": "special",
-      "Power": 35,
-      "Accuracy": 85,
+      "Power": 30,
+      "Accuracy": 100,
       "PP": 15
     },
     {
       "Name": "beat-up",
       "Type": "dark",
       "Category": "physical",
-      "Power": 0,
+      "Power": 20,
       "Accuracy": 100,
       "PP": 10
     },
@@ -2540,9 +2540,9 @@
       "Name": "silver-wind",
       "Type": "bug",
       "Category": "special",
-      "Power": 60,
+      "Power": 100,
       "Accuracy": 100,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "metal-sound",
@@ -2652,7 +2652,7 @@
       "Name": "aerial-ace",
       "Type": "flying",
       "Category": "physical",
-      "Power": 60,
+      "Power": 70,
       "Accuracy": 0,
       "PP": 20
     },
@@ -2692,9 +2692,9 @@
       "Name": "dragon-claw",
       "Type": "dragon",
       "Category": "physical",
-      "Power": 80,
+      "Power": 65,
       "Accuracy": 100,
-      "PP": 15
+      "PP": 20
     },
     {
       "Name": "frenzy-plant",
@@ -3532,7 +3532,7 @@
       "Name": "iron-head",
       "Type": "steel",
       "Category": "physical",
-      "Power": 80,
+      "Power": 85,
       "Accuracy": 100,
       "PP": 15
     },
@@ -3550,7 +3550,7 @@
       "Category": "physical",
       "Power": 100,
       "Accuracy": 80,
-      "PP": 5
+      "PP": 10
     },
     {
       "Name": "captivate",
@@ -4660,25 +4660,25 @@
       "Name": "play-rough",
       "Type": "fairy",
       "Category": "physical",
-      "Power": 90,
+      "Power": 75,
       "Accuracy": 90,
-      "PP": 10
+      "PP": 15
     },
     {
       "Name": "fairy-wind",
       "Type": "fairy",
       "Category": "special",
-      "Power": 40,
+      "Power": 50,
       "Accuracy": 100,
-      "PP": 30
+      "PP": 20
     },
     {
       "Name": "moonblast",
       "Type": "fairy",
       "Category": "special",
-      "Power": 95,
+      "Power": 100,
       "Accuracy": 100,
-      "PP": 15
+      "PP": 10
     },
     {
       "Name": "boomburst",
@@ -7495,6 +7495,22 @@
       "Power": 0,
       "Accuracy": 0,
       "PP": 0
+    },
+    {
+      "Name": "hi-jump-kick",
+      "Type": "fighting",
+      "Category": "physical",
+      "Power": 110,
+      "Accuracy": 90,
+      "PP": 20
+    },
+    {
+      "Name": "faint-attack",
+      "Type": "dark",
+      "Category": "physical",
+      "Power": 70,
+      "Accuracy": 100,
+      "PP": 20
     }
   ]
 ]

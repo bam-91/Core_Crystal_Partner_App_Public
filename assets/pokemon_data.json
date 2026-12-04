@@ -786,6 +786,10 @@
                     "Move": "Rage"
                 },
                 {
+                    "Level": 18,
+                    "Move": "Rock Smash"
+                },
+                {
                     "Level": 21,
                     "Move": "Bite"
                 },
@@ -901,6 +905,10 @@
                     "Move": "Water Gun"
                 },
                 {
+                    "Level": 18,
+                    "Move": "Rock Smash"
+                },
+                {
                     "Level": 21,
                     "Move": "Bite"
                 },
@@ -978,8 +986,8 @@
             },
             "Extreme": {
                 "Type 1": "water",
-                "Type 2": "dark",
-                "Combined Type": "Water / Dark"
+                "Type 2": "dragon",
+                "Combined Type": "Water / Dragon"
             }
         },
         "HP": 85,
@@ -1013,6 +1021,10 @@
                     "Move": "Rage"
                 },
                 {
+                    "Level": 18,
+                    "Move": "Rock Smash"
+                },
+                {
                     "Level": 21,
                     "Move": "Bite"
                 },
@@ -1025,8 +1037,12 @@
                     "Move": "Crunch"
                 },
                 {
-                    "Level": 37,
+                    "Level": 35,
                     "Move": "Slash"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Dragon Claw"
                 },
                 {
                     "Level": 45,
@@ -1039,6 +1055,10 @@
                 {
                     "Level": 55,
                     "Move": "Nasty Plot"
+                },
+                {
+                    "Level": 60,
+                    "Move": "Outrage"
                 }
             ],
             "TM": [
@@ -1716,7 +1736,8 @@
             "2",
             "5",
             "25",
-            "Trees"
+            "Trees",
+            "Viridian Forest"
         ],
         "Moves": {
             "Learned": [
@@ -1758,11 +1779,11 @@
                 },
                 {
                     "Level": 40,
-                    "Move": "Moonblast"
+                    "Move": "Dream Eater"
                 },
                 {
                     "Level": 45,
-                    "Move": "Dream Eater"
+                    "Move": "Moonblast"
                 },
                 {
                     "Level": 50,
@@ -1888,11 +1909,11 @@
                 },
                 {
                     "Level": 40,
-                    "Move": "Moonblast"
+                    "Move": "Dream Eater"
                 },
                 {
                     "Level": 45,
-                    "Move": "Dream Eater"
+                    "Move": "Moonblast"
                 },
                 {
                     "Level": 50,
@@ -1973,7 +1994,6 @@
             "SPROUT TOWER",
             "TIN TOWER",
             "BURNED TOWER",
-            "UNION CAVE",
             "29",
             "32",
             "33",
@@ -2634,7 +2654,9 @@
         "Badges Before Available": 1,
         "Routes": [
             "2",
-            "Trades"
+            "Trades",
+            "Viridian Forest",
+            "Game Corner"
         ],
         "Moves": {
             "Learned": [
@@ -2881,7 +2903,8 @@
             "BUG CONTEST",
             "2",
             "24",
-            "25"
+            "25",
+            "Viridian Forest"
         ],
         "Moves": {
             "Learned": [
@@ -2939,7 +2962,8 @@
         "Routes": [
             "BUG CONTEST",
             "24",
-            "25"
+            "25",
+            "Viridian Forest"
         ],
         "Moves": {
             "Learned": [
@@ -3001,7 +3025,8 @@
             "24",
             "25",
             "26",
-            "Trees"
+            "Trees",
+            "Viridian Forest"
         ],
         "Moves": {
             "Learned": [
@@ -3127,7 +3152,8 @@
         "Badges Before Available": 0,
         "Routes": [
             "ILEX FOREST",
-            "BUG CONTEST"
+            "BUG CONTEST",
+            "Viridian Forest"
         ],
         "Moves": {
             "Learned": [
@@ -3479,9 +3505,9 @@
         "Badges Before Available": 1,
         "Routes": [
             "ILEX FOREST",
-            "BUG CONTEST",
             "37",
-            "2"
+            "2",
+            "Viridian Forest"
         ],
         "Moves": {
             "Learned": [
@@ -3614,7 +3640,7 @@
                 "Pokemon": "Ariados",
                 "Method": "Level",
                 "Requirements": {
-                    "Level": 12
+                    "Level": 14
                 }
             }
         ],
@@ -3741,7 +3767,8 @@
         "Routes": [
             "ILEX FOREST",
             "37",
-            "2"
+            "2",
+            "Viridian Forest"
         ],
         "Moves": {
             "Learned": [
@@ -3994,8 +4021,7 @@
             "MOUNT MORTAR",
             "SILVER CAVE",
             "DARK CAVE BLACKTHORN",
-            "VICTORY ROAD",
-            "Rock Smash"
+            "VICTORY ROAD"
         ],
         "Moves": {
             "Learned": [
@@ -4452,7 +4478,8 @@
                 "Rest",
                 "Attract",
                 "Thief",
-                "Steel Wing"
+                "Steel Wing",
+                "Aerial Ace"
             ],
             "HM": [
                 "Fly"
@@ -4556,12 +4583,114 @@
                 "Rest",
                 "Attract",
                 "Thief",
-                "Steel Wing"
+                "Steel Wing",
+                "Aerial Ace"
             ],
             "HM": [
                 "Fly"
             ],
             "Move Tutor": []
+        }
+    },
+    "Cleffa": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            }
+        },
+        "HP": 50,
+        "Attack": 25,
+        "Defense": 28,
+        "Special Attack": 45,
+        "Special Defense": 55,
+        "Speed": 15,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Clefairy",
+                "Method": "Friendship",
+                "Requirements": {
+                    "Friendship": 220
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 16,
+        "Badges Before Available": 2,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Pound"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Charm"
+                },
+                {
+                    "Level": 6,
+                    "Move": "Encore"
+                },
+                {
+                    "Level": 8,
+                    "Move": "Sing"
+                },
+                {
+                    "Level": 13,
+                    "Move": "Sweet Kiss"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Zap Cannon",
+                "Psych Up",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Icy Wind",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Frustration",
+                "SolarBeam",
+                "Iron Tail",
+                "Return",
+                "Psychic",
+                "Shadow Ball",
+                "Mud-Slap",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Fire Blast",
+                "Defense Curl",
+                "Dream Eater",
+                "Detect",
+                "Rest",
+                "Attract",
+                "Nightmare"
+            ],
+            "HM": [
+                "Flash"
+            ],
+            "Move Tutor": [
+                "Flamethrower"
+            ]
         }
     },
     "Clefairy": {
@@ -4588,7 +4717,7 @@
         "Special Attack": 60,
         "Special Defense": 65,
         "Speed": 35,
-        "Evo Stage": 1,
+        "Evo Stage": 2,
         "Evolutions": [
             {
                 "Pokemon": "Clefable",
@@ -4634,7 +4763,7 @@
                     "Move": "Minimize"
                 },
                 {
-                    "Level": 26,
+                    "Level": 24,
                     "Move": "Play Rough"
                 },
                 {
@@ -4647,11 +4776,11 @@
                 },
                 {
                     "Level": 43,
-                    "Move": "Moonlight"
+                    "Move": "Moonblast"
                 },
                 {
                     "Level": 53,
-                    "Move": "Moonblast"
+                    "Move": "Moonlight"
                 },
                 {
                     "Level": 60,
@@ -4730,7 +4859,7 @@
         "Special Attack": 95,
         "Special Defense": 90,
         "Speed": 60,
-        "Evo Stage": 2,
+        "Evo Stage": 3,
         "Evolutions": [],
         "Legendary": "no",
         "Family": 16,
@@ -4763,7 +4892,7 @@
                     "Move": "Minimize"
                 },
                 {
-                    "Level": 26,
+                    "Level": 24,
                     "Move": "Play Rough"
                 },
                 {
@@ -4776,11 +4905,11 @@
                 },
                 {
                     "Level": 43,
-                    "Move": "Moonlight"
+                    "Move": "Moonblast"
                 },
                 {
                     "Level": 53,
-                    "Move": "Moonblast"
+                    "Move": "Moonlight"
                 },
                 {
                     "Level": 60,
@@ -4836,6 +4965,106 @@
             ]
         }
     },
+    "Igglybuff": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            }
+        },
+        "HP": 90,
+        "Attack": 30,
+        "Defense": 15,
+        "Special Attack": 40,
+        "Special Defense": 20,
+        "Speed": 15,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Jigglypuff",
+                "Method": "Friendship",
+                "Requirements": {
+                    "Friendship": 220
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 17,
+        "Badges Before Available": 0,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Sing"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Charm"
+                },
+                {
+                    "Level": 6,
+                    "Move": "Defense Curl"
+                },
+                {
+                    "Level": 9,
+                    "Move": "Pound"
+                },
+                {
+                    "Level": 14,
+                    "Move": "Sweet Kiss"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Zap Cannon",
+                "Psych Up",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Icy Wind",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Frustration",
+                "SolarBeam",
+                "Return",
+                "Psychic",
+                "Shadow Ball",
+                "Mud-Slap",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Fire Blast",
+                "Defense Curl",
+                "Dream Eater",
+                "Detect",
+                "Rest",
+                "Attract",
+                "Nightmare"
+            ],
+            "HM": [
+                "Flash"
+            ],
+            "Move Tutor": [
+                "Flamethrower"
+            ]
+        }
+    },
     "Jigglypuff": {
         "Types": {
             "Faithful": {
@@ -4860,7 +5089,7 @@
         "Special Attack": 45,
         "Special Defense": 25,
         "Speed": 20,
-        "Evo Stage": 1,
+        "Evo Stage": 2,
         "Evolutions": [
             {
                 "Pokemon": "Wigglytuff",
@@ -5003,7 +5232,7 @@
         "Special Attack": 85,
         "Special Defense": 55,
         "Speed": 45,
-        "Evo Stage": 2,
+        "Evo Stage": 3,
         "Evolutions": [],
         "Legendary": "no",
         "Family": 17,
@@ -6003,8 +6232,8 @@
             },
             "Extreme": {
                 "Type 1": "normal",
-                "Type 2": null,
-                "Combined Type": "Normal"
+                "Type 2": "dragon",
+                "Combined Type": "Normal / Dragon"
             }
         },
         "HP": 100,
@@ -6014,7 +6243,15 @@
         "Special Defense": 65,
         "Speed": 45,
         "Evo Stage": 1,
-        "Evolutions": [],
+        "Evolutions": [
+            {
+                "Pokemon": "Dudunsparce",
+                "Method": "Known Move",
+                "Requirements": {
+                    "Known Move": "Hyper Drill"
+                }
+            }
+        ],
         "Legendary": "no",
         "Family": 21,
         "Badges Before Available": 0,
@@ -6032,12 +6269,16 @@
                     "Move": "Defense Curl"
                 },
                 {
+                    "Level": 9,
+                    "Move": "Rollout"
+                },
+                {
                     "Level": 13,
-                    "Move": "Glare"
+                    "Move": "Dig"
                 },
                 {
                     "Level": 15,
-                    "Move": "Dig"
+                    "Move": "Pursuit"
                 },
                 {
                     "Level": 18,
@@ -6045,7 +6286,7 @@
                 },
                 {
                     "Level": 22,
-                    "Move": "Pursuit"
+                    "Move": "Glare"
                 },
                 {
                     "Level": 26,
@@ -6056,8 +6297,12 @@
                     "Move": "Screech"
                 },
                 {
-                    "Level": 33,
-                    "Move": "Take Down"
+                    "Level": 32,
+                    "Move": "Hyper Drill"
+                },
+                {
+                    "Level": 40,
+                    "Move": "DragonBreath"
                 }
             ],
             "TM": [
@@ -6089,7 +6334,8 @@
                 "Attract",
                 "Thief",
                 "Nightmare",
-                "Stone Edge"
+                "Stone Edge",
+                "DragonBreath"
             ],
             "HM": [
                 "Strength"
@@ -6097,6 +6343,124 @@
             "Move Tutor": [
                 "Flamethrower",
                 "Thunderbolt"
+            ]
+        }
+    },
+    "Dudunsparce": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "normal",
+                "Type 2": "dragon",
+                "Combined Type": "Normal / Dragon"
+            }
+        },
+        "HP": 125,
+        "Attack": 100,
+        "Defense": 80,
+        "Special Attack": 85,
+        "Special Defense": 75,
+        "Speed": 55,
+        "Evo Stage": 2,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 21,
+        "Badges Before Available": 4,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Rage"
+                },
+                {
+                    "Level": 5,
+                    "Move": "Defense Curl"
+                },
+                {
+                    "Level": 9,
+                    "Move": "Rollout"
+                },
+                {
+                    "Level": 13,
+                    "Move": "Dig"
+                },
+                {
+                    "Level": 15,
+                    "Move": "Pursuit"
+                },
+                {
+                    "Level": 18,
+                    "Move": "Spite"
+                },
+                {
+                    "Level": 22,
+                    "Move": "Glare"
+                },
+                {
+                    "Level": 26,
+                    "Move": "AncientPower"
+                },
+                {
+                    "Level": 30,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 32,
+                    "Move": "Hyper Drill"
+                },
+                {
+                    "Level": 40,
+                    "Move": "DragonBreath"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Zap Cannon",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Blizzard",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "SolarBeam",
+                "Iron Tail",
+                "Thunder",
+                "Earthquake",
+                "Return",
+                "Dig",
+                "Shadow Ball",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Fire Blast",
+                "Defense Curl",
+                "Dream Eater",
+                "Rest",
+                "Attract",
+                "Thief",
+                "DragonBreath"
+            ],
+            "HM": [
+                "Strength"
+            ],
+            "Move Tutor": [
+                "Flamethrower",
+                "Thunderbolt",
+                "Ice Beam"
             ]
         }
     },
@@ -6728,7 +7092,6 @@
         "Family": 24,
         "Badges Before Available": 0,
         "Routes": [
-            "SPROUT TOWER",
             "SPROUT TOWER",
             "TIN TOWER",
             "DARK CAVE VIOLET",
@@ -7881,7 +8244,6 @@
         "Family": 28,
         "Badges Before Available": 2,
         "Routes": [
-            "44",
             "14"
         ],
         "Moves": {
@@ -8124,6 +8486,228 @@
             "Move Tutor": []
         }
     },
+    "Paras": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "bug",
+                "Type 2": "grass",
+                "Combined Type": "Bug / Grass"
+            },
+            "Updated": {
+                "Type 1": "bug",
+                "Type 2": "grass",
+                "Combined Type": "Bug / Grass"
+            },
+            "Extreme": {
+                "Type 1": "bug",
+                "Type 2": "grass",
+                "Combined Type": "Bug / Grass"
+            }
+        },
+        "HP": 35,
+        "Attack": 70,
+        "Defense": 55,
+        "Special Attack": 45,
+        "Special Defense": 55,
+        "Speed": 25,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Parasect",
+                "Method": "Level",
+                "Requirements": {
+                    "Level": 24
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 132,
+        "Badges Before Available": 1,
+        "Routes": [
+            "UNION CAVE",
+            "BUG CONTEST"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 5,
+                    "Move": "Absorb"
+                },
+                {
+                    "Level": 7,
+                    "Move": "Stun Spore"
+                },
+                {
+                    "Level": 13,
+                    "Move": "PoisonPowder"
+                },
+                {
+                    "Level": 16,
+                    "Move": "Mega Drain"
+                },
+                {
+                    "Level": 19,
+                    "Move": "Leech Life"
+                },
+                {
+                    "Level": 24,
+                    "Move": "Spore"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Slash"
+                },
+                {
+                    "Level": 36,
+                    "Move": "Growth"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Giga Drain"
+                }
+            ],
+            "TM": [
+                "Curse",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Sweet Scent",
+                "Snore",
+                "Protect",
+                "Giga Drain",
+                "Endure",
+                "Frustration",
+                "SolarBeam",
+                "Return",
+                "Dig",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Sludge Bomb",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fury Cutter"
+            ],
+            "HM": [
+                "Cut",
+                "Flash"
+            ],
+            "Move Tutor": []
+        }
+    },
+    "Parasect": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "bug",
+                "Type 2": "grass",
+                "Combined Type": "Bug / Grass"
+            },
+            "Updated": {
+                "Type 1": "bug",
+                "Type 2": "grass",
+                "Combined Type": "Bug / Grass"
+            },
+            "Extreme": {
+                "Type 1": "bug",
+                "Type 2": "grass",
+                "Combined Type": "Bug / Grass"
+            }
+        },
+        "HP": 60,
+        "Attack": 95,
+        "Defense": 80,
+        "Special Attack": 60,
+        "Special Defense": 80,
+        "Speed": 30,
+        "Evo Stage": 2,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 132,
+        "Badges Before Available": 3,
+        "Routes": [
+            "UNION CAVE"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Absorb"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Stun Spore"
+                },
+                {
+                    "Level": 13,
+                    "Move": "PoisonPowder"
+                },
+                {
+                    "Level": 16,
+                    "Move": "Mega Drain"
+                },
+                {
+                    "Level": 19,
+                    "Move": "Leech Life"
+                },
+                {
+                    "Level": 24,
+                    "Move": "Spore"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Slash"
+                },
+                {
+                    "Level": 36,
+                    "Move": "Growth"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Giga Drain"
+                }
+            ],
+            "TM": [
+                "Curse",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Sweet Scent",
+                "Snore",
+                "Hyper Beam",
+                "Protect",
+                "Giga Drain",
+                "Endure",
+                "Frustration",
+                "SolarBeam",
+                "Return",
+                "Dig",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Sludge Bomb",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fury Cutter"
+            ],
+            "HM": [
+                "Cut",
+                "Flash"
+            ],
+            "Move Tutor": []
+        }
+    },
     "Poliwag": {
         "Types": {
             "Faithful": {
@@ -8288,9 +8872,9 @@
         "Badges Before Available": 3,
         "Routes": [
             "44",
-            "SILVER CAVE",
             "28",
-            "Fishing"
+            "Fishing",
+            "Mt. Silver (Outside)"
         ],
         "Moves": {
             "Learned": [
@@ -8516,8 +9100,7 @@
         "Family": 29,
         "Badges Before Available": 5,
         "Routes": [
-            "RUINS OF ALPH",
-            "44"
+            "Fishing"
         ],
         "Moves": {
             "Learned": [
@@ -8657,7 +9240,8 @@
         "Badges Before Available": 0,
         "Routes": [
             "Fishing",
-            "Lake of Rage"
+            "Lake of Rage",
+            "DRAGONS DEN"
         ],
         "Moves": {
             "Learned": [
@@ -10317,6 +10901,10 @@
                     "Move": "Psychic"
                 },
                 {
+                    "Level": 42,
+                    "Move": "Calm Mind"
+                },
+                {
                     "Level": 45,
                     "Move": "Reflect"
                 }
@@ -10423,6 +11011,10 @@
                 {
                     "Level": 38,
                     "Move": "Psychic"
+                },
+                {
+                    "Level": 42,
+                    "Move": "Calm Mind"
                 },
                 {
                     "Level": 45,
@@ -11486,7 +12078,6 @@
         "Badges Before Available": 2,
         "Routes": [
             "RUINS OF ALPH",
-            "BUG CONTEST",
             "35",
             "Trees"
         ],
@@ -11518,7 +12109,7 @@
                 },
                 {
                     "Level": 23,
-                    "Move": "Swift"
+                    "Move": "Wing Attack"
                 },
                 {
                     "Level": 28,
@@ -11634,7 +12225,7 @@
                 },
                 {
                     "Level": 23,
-                    "Move": "Swift"
+                    "Move": "Wing Attack"
                 },
                 {
                     "Level": 28,
@@ -11688,6 +12279,112 @@
             ],
             "HM": [
                 "Fly",
+                "Flash"
+            ],
+            "Move Tutor": []
+        }
+    },
+    "Sunkern": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "grass",
+                "Type 2": null,
+                "Combined Type": "Grass"
+            },
+            "Updated": {
+                "Type 1": "grass",
+                "Type 2": null,
+                "Combined Type": "Grass"
+            },
+            "Extreme": {
+                "Type 1": "grass",
+                "Type 2": null,
+                "Combined Type": "Grass"
+            }
+        },
+        "HP": 30,
+        "Attack": 30,
+        "Defense": 30,
+        "Special Attack": 30,
+        "Special Defense": 30,
+        "Speed": 30,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Sunflora",
+                "Method": "Item",
+                "Requirements": {
+                    "Item": "Sun Stone"
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 41,
+        "Badges Before Available": 0,
+        "Routes": [
+            "SPROUT TOWER"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Absorb"
+                },
+                {
+                    "Level": 4,
+                    "Move": "Growth"
+                },
+                {
+                    "Level": 10,
+                    "Move": "Mega Drain"
+                },
+                {
+                    "Level": 15,
+                    "Move": "Razor Leaf"
+                },
+                {
+                    "Level": 19,
+                    "Move": "Sunny Day"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Synthesis"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Petal Dance"
+                },
+                {
+                    "Level": 36,
+                    "Move": "SolarBeam"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Giga Drain"
+                }
+            ],
+            "TM": [
+                "Curse",
+                "Toxic",
+                "Hidden Power",
+                "Sunny Day",
+                "Sweet Scent",
+                "Snore",
+                "Protect",
+                "Giga Drain",
+                "Endure",
+                "Frustration",
+                "SolarBeam",
+                "Return",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Sludge Bomb",
+                "Rest",
+                "Attract"
+            ],
+            "HM": [
+                "Cut",
                 "Flash"
             ],
             "Move Tutor": []
@@ -12509,7 +13206,8 @@
         "Family": 46,
         "Badges Before Available": 2,
         "Routes": [
-            "BUG CONTEST"
+            "BUG CONTEST",
+            "Trees"
         ],
         "Moves": {
             "Learned": [
@@ -12742,7 +13440,8 @@
         "Family": 47,
         "Badges Before Available": 2,
         "Routes": [
-            "BUG CONTEST"
+            "BUG CONTEST",
+            "Trees"
         ],
         "Moves": {
             "Learned": [
@@ -12849,7 +13548,8 @@
         "Badges Before Available": 3,
         "Routes": [
             "28",
-            "Trees"
+            "Trees",
+            "Viridian Forest"
         ],
         "Moves": {
             "Learned": [
@@ -13528,7 +14228,15 @@
         "Special Defense": 70,
         "Speed": 70,
         "Evo Stage": 2,
-        "Evolutions": [],
+        "Evolutions": [
+            {
+                "Pokemon": "Magnezone",
+                "Method": "Item",
+                "Requirements": {
+                    "Item": "Thunder Stone"
+                }
+            }
+        ],
         "Legendary": "no",
         "Family": 51,
         "Badges Before Available": 4,
@@ -13593,6 +14301,114 @@
                 "Zap Cannon",
                 "Hidden Power",
                 "Snore",
+                "Hyper Beam",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Thunder",
+                "Return",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "Rest"
+            ],
+            "HM": [
+                "Flash"
+            ],
+            "Move Tutor": [
+                "Thunderbolt"
+            ]
+        }
+    },
+    "Magnezone": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "electric",
+                "Type 2": "steel",
+                "Combined Type": "Electric / Steel"
+            },
+            "Updated": {
+                "Type 1": "electric",
+                "Type 2": "steel",
+                "Combined Type": "Electric / Steel"
+            },
+            "Extreme": {
+                "Type 1": "electric",
+                "Type 2": "steel",
+                "Combined Type": "Electric / Steel"
+            }
+        },
+        "HP": 70,
+        "Attack": 70,
+        "Defense": 115,
+        "Special Attack": 130,
+        "Special Defense": 90,
+        "Speed": 60,
+        "Evo Stage": 3,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 51,
+        "Badges Before Available": 4,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "SonicBoom"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Supersonic"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Tackle"
+                },
+                {
+                    "Level": 1,
+                    "Move": "ThunderShock"
+                },
+                {
+                    "Level": 21,
+                    "Move": "Thunder Wave"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Spark"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Tri Attack"
+                },
+                {
+                    "Level": 33,
+                    "Move": "Iron Head"
+                },
+                {
+                    "Level": 36,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Thunderbolt"
+                },
+                {
+                    "Level": 45,
+                    "Move": "Lock-On"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Zap Cannon"
+                }
+            ],
+            "TM": [
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Zap Cannon",
+                "Hidden Power",
+                "Sunny Day",
                 "Hyper Beam",
                 "Protect",
                 "Rain Dance",
@@ -13822,6 +14638,267 @@
             ],
             "HM": [
                 "Flash"
+            ],
+            "Move Tutor": [
+                "Thunderbolt"
+            ]
+        }
+    },
+    "Aipom": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            }
+        },
+        "HP": 55,
+        "Attack": 70,
+        "Defense": 55,
+        "Special Attack": 40,
+        "Special Defense": 55,
+        "Speed": 85,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Ambipom",
+                "Method": "Known Move",
+                "Requirements": {
+                    "Known Move": "Double Hit"
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 135,
+        "Badges Before Available": 2,
+        "Routes": [
+            "Trees"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Tail Whip"
+                },
+                {
+                    "Level": 6,
+                    "Move": "Mud-Slap"
+                },
+                {
+                    "Level": 12,
+                    "Move": "Baton Pass"
+                },
+                {
+                    "Level": 15,
+                    "Move": "Thief"
+                },
+                {
+                    "Level": 18,
+                    "Move": "Low Kick"
+                },
+                {
+                    "Level": 22,
+                    "Move": "Swift"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Agility"
+                },
+                {
+                    "Level": 32,
+                    "Move": "Double Hit"
+                },
+                {
+                    "Level": 36,
+                    "Move": "Nasty Plot"
+                },
+                {
+                    "Level": 46,
+                    "Move": "Double-Edge"
+                }
+            ],
+            "TM": [
+                "DynamicPunch",
+                "Headbutt",
+                "Curse",
+                "Toxic",
+                "Zap Cannon",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Protect",
+                "Endure",
+                "Frustration",
+                "Iron Tail",
+                "Thunder",
+                "Return",
+                "Shadow Ball",
+                "Mud-Slap",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "Defense Curl",
+                "ThunderPunch",
+                "Dream Eater",
+                "Detect",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fire Punch",
+                "Fury Cutter",
+                "Nightmare"
+            ],
+            "HM": [
+                "Cut",
+                "Strength"
+            ],
+            "Move Tutor": [
+                "Thunderbolt"
+            ]
+        }
+    },
+    "Ambipom": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            }
+        },
+        "HP": 75,
+        "Attack": 105,
+        "Defense": 66,
+        "Special Attack": 68,
+        "Special Defense": 66,
+        "Speed": 115,
+        "Evo Stage": 2,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 135,
+        "Badges Before Available": 4,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Headbutt"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Leer"
+                },
+                {
+                    "Level": 6,
+                    "Move": "Mud-Slap"
+                },
+                {
+                    "Level": 12,
+                    "Move": "Baton Pass"
+                },
+                {
+                    "Level": 15,
+                    "Move": "Thief"
+                },
+                {
+                    "Level": 18,
+                    "Move": "Low Kick"
+                },
+                {
+                    "Level": 22,
+                    "Move": "Swift"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Agility"
+                },
+                {
+                    "Level": 32,
+                    "Move": "Double Hit"
+                },
+                {
+                    "Level": 39,
+                    "Move": "Nasty Plot"
+                },
+                {
+                    "Level": 43,
+                    "Move": "Double-Edge"
+                }
+            ],
+            "TM": [
+                "DynamicPunch",
+                "Headbutt",
+                "Curse",
+                "Toxic",
+                "Zap Cannon",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Hyper Beam",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "SolarBeam",
+                "Iron Tail",
+                "Thunder",
+                "Return",
+                "Dig",
+                "Shadow Ball",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "Defense Curl",
+                "ThunderPunch",
+                "Dream Eater",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fire Punch",
+                "Aerial Ace"
+            ],
+            "HM": [
+                "Cut",
+                "Strength"
             ],
             "Move Tutor": [
                 "Thunderbolt"
@@ -15012,6 +16089,209 @@
             ]
         }
     },
+    "Diglett": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "ground",
+                "Type 2": null,
+                "Combined Type": "Ground"
+            },
+            "Updated": {
+                "Type 1": "ground",
+                "Type 2": null,
+                "Combined Type": "Ground"
+            },
+            "Extreme": {
+                "Type 1": "ground",
+                "Type 2": null,
+                "Combined Type": "Ground"
+            }
+        },
+        "HP": 10,
+        "Attack": 55,
+        "Defense": 25,
+        "Special Attack": 35,
+        "Special Defense": 45,
+        "Speed": 95,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Dugtrio",
+                "Method": "Level",
+                "Requirements": {
+                    "Level": 26
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 133,
+        "Badges Before Available": 8,
+        "Routes": [
+            "Diglett\u0027s Cave"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 5,
+                    "Move": "Growl"
+                },
+                {
+                    "Level": 9,
+                    "Move": "Magnitude"
+                },
+                {
+                    "Level": 17,
+                    "Move": "Dig"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Sand Attack"
+                },
+                {
+                    "Level": 33,
+                    "Move": "Slash"
+                },
+                {
+                    "Level": 41,
+                    "Move": "Earthquake"
+                },
+                {
+                    "Level": 49,
+                    "Move": "Fissure"
+                }
+            ],
+            "TM": [
+                "Curse",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Protect",
+                "Endure",
+                "Frustration",
+                "Earthquake",
+                "Return",
+                "Dig",
+                "Mud-Slap",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Sludge Bomb",
+                "Rest",
+                "Attract",
+                "Thief"
+            ],
+            "HM": [
+                "Cut"
+            ],
+            "Move Tutor": []
+        }
+    },
+    "Dugtrio": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "ground",
+                "Type 2": null,
+                "Combined Type": "Ground"
+            },
+            "Updated": {
+                "Type 1": "ground",
+                "Type 2": null,
+                "Combined Type": "Ground"
+            },
+            "Extreme": {
+                "Type 1": "ground",
+                "Type 2": null,
+                "Combined Type": "Ground"
+            }
+        },
+        "HP": 35,
+        "Attack": 80,
+        "Defense": 50,
+        "Special Attack": 50,
+        "Special Defense": 70,
+        "Speed": 120,
+        "Evo Stage": 2,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 133,
+        "Badges Before Available": 8,
+        "Routes": [
+            "Diglett\u0027s Cave"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Tri Attack"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Growl"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Magnitude"
+                },
+                {
+                    "Level": 17,
+                    "Move": "Dig"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Sand Attack"
+                },
+                {
+                    "Level": 33,
+                    "Move": "Slash"
+                },
+                {
+                    "Level": 41,
+                    "Move": "Earthquake"
+                },
+                {
+                    "Level": 49,
+                    "Move": "Fissure"
+                }
+            ],
+            "TM": [
+                "Curse",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Hyper Beam",
+                "Protect",
+                "Endure",
+                "Frustration",
+                "Earthquake",
+                "Return",
+                "Dig",
+                "Mud-Slap",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Sludge Bomb",
+                "Rest",
+                "Attract",
+                "Thief"
+            ],
+            "HM": [
+                "Cut"
+            ],
+            "Move Tutor": []
+        }
+    },
     "Mankey": {
         "Types": {
             "Faithful": {
@@ -15076,16 +16356,16 @@
                     "Move": "Fury Swipes"
                 },
                 {
-                    "Level": 27,
+                    "Level": 25,
                     "Move": "Focus Energy"
                 },
                 {
-                    "Level": 33,
-                    "Move": "Agility"
+                    "Level": 31,
+                    "Move": "Cross Chop"
                 },
                 {
                     "Level": 39,
-                    "Move": "Cross Chop"
+                    "Move": "Agility"
                 },
                 {
                     "Level": 45,
@@ -15160,7 +16440,16 @@
         "Special Defense": 70,
         "Speed": 95,
         "Evo Stage": 2,
-        "Evolutions": [],
+        "Evolutions": [
+            {
+                "Pokemon": "Annihilape",
+                "Method": "Running Out of PP",
+                "Requirements": {
+                    "Move": "Rage Fist",
+                    "Condition": "After Winning a Battle"
+                }
+            }
+        ],
         "Legendary": "no",
         "Family": 58,
         "Badges Before Available": 4,
@@ -15195,7 +16484,7 @@
                     "Move": "Fury Swipes"
                 },
                 {
-                    "Level": 27,
+                    "Level": 25,
                     "Move": "Focus Energy"
                 },
                 {
@@ -15203,12 +16492,16 @@
                     "Move": "Rage"
                 },
                 {
-                    "Level": 33,
-                    "Move": "Agility"
+                    "Level": 31,
+                    "Move": "Cross Chop"
                 },
                 {
-                    "Level": 39,
-                    "Move": "Cross Chop"
+                    "Level": 35,
+                    "Move": "Rage Fist"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Agility"
                 },
                 {
                     "Level": 45,
@@ -15259,6 +16552,130 @@
             ]
         }
     },
+    "Annihilape": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "fighting",
+                "Type 2": "ghost",
+                "Combined Type": "Fighting / Ghost"
+            },
+            "Updated": {
+                "Type 1": "fighting",
+                "Type 2": "ghost",
+                "Combined Type": "Fighting / Ghost"
+            },
+            "Extreme": {
+                "Type 1": "fighting",
+                "Type 2": "ghost",
+                "Combined Type": "Fighting / Ghost"
+            }
+        },
+        "HP": 110,
+        "Attack": 115,
+        "Defense": 80,
+        "Special Attack": 50,
+        "Special Defense": 90,
+        "Speed": 90,
+        "Evo Stage": 3,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 58,
+        "Badges Before Available": 5,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Leer"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Low Kick"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Rage"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 15,
+                    "Move": "Karate Chop"
+                },
+                {
+                    "Level": 21,
+                    "Move": "Fury Swipes"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Focus Energy"
+                },
+                {
+                    "Level": 27,
+                    "Move": "Rage"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Cross Chop"
+                },
+                {
+                    "Level": 35,
+                    "Move": "Rage Fist"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Agility"
+                },
+                {
+                    "Level": 45,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 51,
+                    "Move": "Thrash"
+                }
+            ],
+            "TM": [
+                "DynamicPunch",
+                "Headbutt",
+                "Curse",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Hyper Beam",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Iron Tail",
+                "Thunder",
+                "Earthquake",
+                "Return",
+                "Dig",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "Defense Curl",
+                "ThunderPunch",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fire Punch",
+                "Aerial Ace",
+                "Stone Edge"
+            ],
+            "HM": [
+                "Strength"
+            ],
+            "Move Tutor": [
+                "Thunderbolt"
+            ]
+        }
+    },
     "Meowth": {
         "Types": {
             "Faithful": {
@@ -15290,6 +16707,13 @@
                 "Method": "Level",
                 "Requirements": {
                     "Level": 22
+                }
+            },
+            {
+                "Pokemon": "Perrserker",
+                "Method": "Item",
+                "Requirements": {
+                    "Item": "Metal Coat"
                 }
             }
         ],
@@ -15519,6 +16943,139 @@
                 "Aerial Ace"
             ],
             "HM": [],
+            "Move Tutor": [
+                "Thunderbolt"
+            ]
+        }
+    },
+    "Perrserker": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "steel",
+                "Type 2": null,
+                "Combined Type": "Steel"
+            },
+            "Updated": {
+                "Type 1": "steel",
+                "Type 2": null,
+                "Combined Type": "Steel"
+            },
+            "Extreme": {
+                "Type 1": "steel",
+                "Type 2": null,
+                "Combined Type": "Steel"
+            }
+        },
+        "HP": 80,
+        "Attack": 115,
+        "Defense": 105,
+        "Special Attack": 55,
+        "Special Defense": 75,
+        "Speed": 55,
+        "Evo Stage": 2,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 59,
+        "Badges Before Available": 6,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Metal Claw"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Counter"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Growl"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Sharpen"
+                },
+                {
+                    "Level": 12,
+                    "Move": "Pay Day"
+                },
+                {
+                    "Level": 16,
+                    "Move": "Metal Claw"
+                },
+                {
+                    "Level": 20,
+                    "Move": "Pursuit"
+                },
+                {
+                    "Level": 24,
+                    "Move": "Swagger"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Rapid Spin"
+                },
+                {
+                    "Level": 34,
+                    "Move": "Iron Head"
+                },
+                {
+                    "Level": 38,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 42,
+                    "Move": "Slash"
+                },
+                {
+                    "Level": 48,
+                    "Move": "Crunch"
+                },
+                {
+                    "Level": 54,
+                    "Move": "Thrash"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Curse",
+                "Roar",
+                "Toxic",
+                "Zap Cannon",
+                "Rock Smash",
+                "Psych Up",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Hyper Beam",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Iron Tail",
+                "Thunder",
+                "Return",
+                "Dig",
+                "Shadow Ball",
+                "Mud-Slap",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fury Cutter",
+                "Play Rough"
+            ],
+            "HM": [
+                "Cut",
+                "Strength",
+                "Flash"
+            ],
             "Move Tutor": [
                 "Thunderbolt"
             ]
@@ -16126,6 +17683,261 @@
             ]
         }
     },
+    "Riolu": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "fighting",
+                "Type 2": null,
+                "Combined Type": "Fighting"
+            },
+            "Updated": {
+                "Type 1": "fighting",
+                "Type 2": null,
+                "Combined Type": "Fighting"
+            },
+            "Extreme": {
+                "Type 1": "fighting",
+                "Type 2": null,
+                "Combined Type": "Fighting"
+            }
+        },
+        "HP": 40,
+        "Attack": 70,
+        "Defense": 40,
+        "Special Attack": 35,
+        "Special Defense": 40,
+        "Speed": 60,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Lucario",
+                "Method": "Friendship",
+                "Requirements": {
+                    "Friendship": 220,
+                    "Time": "Day"
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 139,
+        "Badges Before Available": 2,
+        "Routes": [
+            "39",
+            "Gift Pokemon"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Foresight"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Quick Attack"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Endure"
+                },
+                {
+                    "Level": 6,
+                    "Move": "Counter"
+                },
+                {
+                    "Level": 11,
+                    "Move": "Mach Punch"
+                },
+                {
+                    "Level": 15,
+                    "Move": "Metal Claw"
+                },
+                {
+                    "Level": 19,
+                    "Move": "Reversal"
+                },
+                {
+                    "Level": 19,
+                    "Move": "Bone Rush"
+                },
+                {
+                    "Level": 24,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Psych Up"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Roar",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Frustration",
+                "Iron Tail",
+                "Earthquake",
+                "Return",
+                "Dig",
+                "Mud-Slap",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "ThunderPunch",
+                "Detect",
+                "Rest",
+                "Attract",
+                "Fury Cutter"
+            ],
+            "HM": [
+                "Strength"
+            ],
+            "Move Tutor": []
+        }
+    },
+    "Lucario": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "fighting",
+                "Type 2": "steel",
+                "Combined Type": "Fighting / Steel"
+            },
+            "Updated": {
+                "Type 1": "fighting",
+                "Type 2": "steel",
+                "Combined Type": "Fighting / Steel"
+            },
+            "Extreme": {
+                "Type 1": "fighting",
+                "Type 2": "steel",
+                "Combined Type": "Fighting / Steel"
+            }
+        },
+        "HP": 70,
+        "Attack": 110,
+        "Defense": 70,
+        "Special Attack": 115,
+        "Special Defense": 70,
+        "Speed": 90,
+        "Evo Stage": 2,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 139,
+        "Badges Before Available": 4,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Aura Sphere"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Foresight"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Detect"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Metal Claw"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Quick Attack"
+                },
+                {
+                    "Level": 6,
+                    "Move": "Counter"
+                },
+                {
+                    "Level": 11,
+                    "Move": "Mach Punch"
+                },
+                {
+                    "Level": 15,
+                    "Move": "Metal Claw"
+                },
+                {
+                    "Level": 19,
+                    "Move": "Bone Rush"
+                },
+                {
+                    "Level": 24,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Faint Attack"
+                },
+                {
+                    "Level": 33,
+                    "Move": "Swords Dance"
+                },
+                {
+                    "Level": 37,
+                    "Move": "Iron Head"
+                },
+                {
+                    "Level": 42,
+                    "Move": "Agility"
+                },
+                {
+                    "Level": 47,
+                    "Move": "DragonBreath"
+                },
+                {
+                    "Level": 51,
+                    "Move": "ExtremeSpeed"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Roar",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Hyper Beam",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Frustration",
+                "Iron Tail",
+                "DragonBreath",
+                "Earthquake",
+                "Return",
+                "Dig",
+                "Psychic",
+                "Shadow Ball",
+                "Mud-Slap",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "ThunderPunch",
+                "Detect",
+                "Rest",
+                "Attract",
+                "Fury Cutter",
+                "Stone Edge"
+            ],
+            "HM": [
+                "Strength"
+            ],
+            "Move Tutor": []
+        }
+    },
     "Tyrogue": {
         "Types": {
             "Faithful": {
@@ -16157,7 +17969,7 @@
                 "Method": "Level",
                 "Requirements": {
                     "Level": 20,
-                    "Stat Comparison": "Attack \u003e Defense"
+                    "Stat Comparison": "Attack > Defense"
                 }
             },
             {
@@ -16165,7 +17977,7 @@
                 "Method": "Level",
                 "Requirements": {
                     "Level": 20,
-                    "Stat Comparison": "Attack \u003c Defense"
+                    "Stat Comparison": "Attack < Defense"
                 }
             },
             {
@@ -16577,14 +18389,22 @@
                 "Combined Type": "Dark / Psychic"
             }
         },
-        "HP": 80,
-        "Attack": 85,
+        "HP": 70,
+        "Attack": 80,
         "Defense": 65,
         "Special Attack": 90,
         "Special Defense": 65,
         "Speed": 85,
-        "Evo Stage": 2,
-        "Evolutions": [],
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Farigiraf",
+                "Method": "Known Move",
+                "Requirements": {
+                    "Known Move": "Zen Headbutt"
+                }
+            }
+        ],
         "Legendary": "no",
         "Family": 63,
         "Badges Before Available": 3,
@@ -16630,6 +18450,10 @@
                     "Move": "Baton Pass"
                 },
                 {
+                    "Level": 32,
+                    "Move": "Zen Headbutt"
+                },
+                {
                     "Level": 36,
                     "Move": "Crunch"
                 },
@@ -16672,6 +18496,131 @@
                 "Thief",
                 "Nightmare",
                 "Play Rough"
+            ],
+            "HM": [
+                "Strength"
+            ],
+            "Move Tutor": [
+                "Thunderbolt"
+            ]
+        }
+    },
+    "Farigiraf": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": "psychic",
+                "Combined Type": "Normal / Psychic"
+            },
+            "Updated": {
+                "Type 1": "psychic",
+                "Type 2": "dark",
+                "Combined Type": "Psychic / Dark"
+            },
+            "Extreme": {
+                "Type 1": "psychic",
+                "Type 2": "dark",
+                "Combined Type": "Psychic / Dark"
+            }
+        },
+        "HP": 120,
+        "Attack": 90,
+        "Defense": 70,
+        "Special Attack": 110,
+        "Special Defense": 70,
+        "Speed": 60,
+        "Evo Stage": 2,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 63,
+        "Badges Before Available": 4,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Confusion"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Growl"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Stomp"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Tackle"
+                },
+                {
+                    "Level": 7,
+                    "Move": "Confusion"
+                },
+                {
+                    "Level": 13,
+                    "Move": "Stomp"
+                },
+                {
+                    "Level": 20,
+                    "Move": "Agility"
+                },
+                {
+                    "Level": 26,
+                    "Move": "Psybeam"
+                },
+                {
+                    "Level": 30,
+                    "Move": "Baton Pass"
+                },
+                {
+                    "Level": 32,
+                    "Move": "Zen Headbutt"
+                },
+                {
+                    "Level": 36,
+                    "Move": "Crunch"
+                },
+                {
+                    "Level": 44,
+                    "Move": "Nasty Plot"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Psychic"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Curse",
+                "Toxic",
+                "Zap Cannon",
+                "Rock Smash",
+                "Psych Up",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Hyper Beam",
+                "Protect",
+                "Endure",
+                "Iron Tail",
+                "Thunder",
+                "Earthquake",
+                "Return",
+                "Psychic",
+                "Shadow Ball",
+                "Mud-Slap",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "Dream Eater",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Nightmare",
+                "Play Rough",
+                "Nasty Plot"
             ],
             "HM": [
                 "Strength"
@@ -17643,6 +19592,136 @@
             ]
         }
     },
+    "Mime-Jr": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "psychic",
+                "Type 2": "fairy",
+                "Combined Type": "Psychic / Fairy"
+            },
+            "Updated": {
+                "Type 1": "psychic",
+                "Type 2": "fairy",
+                "Combined Type": "Psychic / Fairy"
+            },
+            "Extreme": {
+                "Type 1": "psychic",
+                "Type 2": "fairy",
+                "Combined Type": "Psychic / Fairy"
+            }
+        },
+        "HP": 30,
+        "Attack": 35,
+        "Defense": 45,
+        "Special Attack": 80,
+        "Special Defense": 95,
+        "Speed": 65,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Mr-Mime",
+                "Method": "Known Move",
+                "Requirements": {
+                    "Known Move": "Mimic"
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 69,
+        "Badges Before Available": 2,
+        "Routes": [
+            "Gift Pokemon"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Barrier"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Fairy Wind"
+                },
+                {
+                    "Level": 6,
+                    "Move": "Confusion"
+                },
+                {
+                    "Level": 11,
+                    "Move": "Substitute"
+                },
+                {
+                    "Level": 15,
+                    "Move": "Mimic"
+                },
+                {
+                    "Level": 21,
+                    "Move": "DoubleSlap"
+                },
+                {
+                    "Level": 26,
+                    "Move": "Psybeam"
+                },
+                {
+                    "Level": 26,
+                    "Move": "Light Screen"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Reflect"
+                },
+                {
+                    "Level": 36,
+                    "Move": "Play Rough"
+                },
+                {
+                    "Level": 41,
+                    "Move": "Baton Pass"
+                },
+                {
+                    "Level": 46,
+                    "Move": "Safeguard"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Psychic"
+                },
+                {
+                    "Level": 55,
+                    "Move": "Moonblast"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Icy Wind",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "SolarBeam",
+                "Thunder",
+                "Return",
+                "Psychic",
+                "Shadow Ball",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Dream Eater",
+                "Rest",
+                "Attract",
+                "Thief"
+            ],
+            "HM": [
+                "Flash"
+            ],
+            "Move Tutor": [
+                "Thunderbolt"
+            ]
+        }
+    },
     "Mr-Mime": {
         "Types": {
             "Faithful": {
@@ -17667,7 +19746,7 @@
         "Special Attack": 100,
         "Special Defense": 120,
         "Speed": 90,
-        "Evo Stage": 1,
+        "Evo Stage": 2,
         "Evolutions": [
             {
                 "Pokemon": "Mr-Rime",
@@ -17713,15 +19792,15 @@
                 },
                 {
                     "Level": 26,
-                    "Move": "Light Screen"
+                    "Move": "Psybeam"
                 },
                 {
                     "Level": 26,
-                    "Move": "Reflect"
+                    "Move": "Light Screen"
                 },
                 {
                     "Level": 31,
-                    "Move": "Psybeam"
+                    "Move": "Reflect"
                 },
                 {
                     "Level": 36,
@@ -17808,7 +19887,7 @@
         "Special Attack": 110,
         "Special Defense": 100,
         "Speed": 70,
-        "Evo Stage": 2,
+        "Evo Stage": 3,
         "Evolutions": [],
         "Legendary": "no",
         "Family": 69,
@@ -17846,11 +19925,11 @@
                 },
                 {
                     "Level": 26,
-                    "Move": "Reflect"
+                    "Move": "Psybeam"
                 },
                 {
                     "Level": 31,
-                    "Move": "Psybeam"
+                    "Move": "Reflect"
                 },
                 {
                     "Level": 36,
@@ -17911,6 +19990,86 @@
                 "Thunderbolt",
                 "Ice Beam"
             ]
+        }
+    },
+    "Smeargle": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            }
+        },
+        "HP": 55,
+        "Attack": 20,
+        "Defense": 35,
+        "Special Attack": 20,
+        "Special Defense": 45,
+        "Speed": 75,
+        "Evo Stage": 1,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 138,
+        "Badges Before Available": 4,
+        "Routes": [
+            "RUINS OF ALPH"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Sketch"
+                },
+                {
+                    "Level": 11,
+                    "Move": "Sketch"
+                },
+                {
+                    "Level": 21,
+                    "Move": "Sketch"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Sketch"
+                },
+                {
+                    "Level": 41,
+                    "Move": "Sketch"
+                },
+                {
+                    "Level": 51,
+                    "Move": "Sketch"
+                },
+                {
+                    "Level": 61,
+                    "Move": "Sketch"
+                },
+                {
+                    "Level": 71,
+                    "Move": "Sketch"
+                },
+                {
+                    "Level": 81,
+                    "Move": "Sketch"
+                },
+                {
+                    "Level": 91,
+                    "Move": "Sketch"
+                }
+            ],
+            "TM": [],
+            "HM": [],
+            "Move Tutor": []
         }
     },
     "Farfetch\u0027d": {
@@ -19130,6 +21289,133 @@
             ]
         }
     },
+    "Shuckle": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "bug",
+                "Type 2": "rock",
+                "Combined Type": "Bug / Rock"
+            },
+            "Updated": {
+                "Type 1": "bug",
+                "Type 2": "rock",
+                "Combined Type": "Bug / Rock"
+            },
+            "Extreme": {
+                "Type 1": "bug",
+                "Type 2": "rock",
+                "Combined Type": "Bug / Rock"
+            }
+        },
+        "HP": 20,
+        "Attack": 10,
+        "Defense": 230,
+        "Special Attack": 10,
+        "Special Defense": 230,
+        "Speed": 5,
+        "Evo Stage": 1,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 136,
+        "Badges Before Available": 3,
+        "Routes": [
+            "Rock Smash"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Constrict"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Withdraw"
+                },
+                {
+                    "Level": 7,
+                    "Move": "Wrap"
+                },
+                {
+                    "Level": 10,
+                    "Move": "Acid"
+                },
+                {
+                    "Level": 13,
+                    "Move": "Encore"
+                },
+                {
+                    "Level": 19,
+                    "Move": "Defense Curl"
+                },
+                {
+                    "Level": 21,
+                    "Move": "Rollout"
+                },
+                {
+                    "Level": 23,
+                    "Move": "Bide"
+                },
+                {
+                    "Level": 27,
+                    "Move": "Sandstorm"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Toxic"
+                },
+                {
+                    "Level": 34,
+                    "Move": "Safeguard"
+                },
+                {
+                    "Level": 37,
+                    "Move": "Acid Armor"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Rest"
+                },
+                {
+                    "Level": 44,
+                    "Move": "Protect"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Skull Bash"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Protect",
+                "Endure",
+                "Frustration",
+                "Earthquake",
+                "Return",
+                "Dig",
+                "Mud-Slap",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Sludge Bomb",
+                "Sandstorm",
+                "Defense Curl",
+                "Rest",
+                "Attract"
+            ],
+            "HM": [
+                "Strength",
+                "Flash"
+            ],
+            "Move Tutor": []
+        }
+    },
     "Staryu": {
         "Types": {
             "Faithful": {
@@ -19577,6 +21863,120 @@
             ],
             "HM": [
                 "Surf",
+                "Whirlpool"
+            ],
+            "Move Tutor": [
+                "Ice Beam"
+            ]
+        }
+    },
+    "Corsola": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "water",
+                "Type 2": "rock",
+                "Combined Type": "Water / Rock"
+            },
+            "Updated": {
+                "Type 1": "water",
+                "Type 2": "rock",
+                "Combined Type": "Water / Rock"
+            },
+            "Extreme": {
+                "Type 1": "water",
+                "Type 2": "rock",
+                "Combined Type": "Water / Rock"
+            }
+        },
+        "HP": 55,
+        "Attack": 55,
+        "Defense": 85,
+        "Special Attack": 65,
+        "Special Defense": 85,
+        "Speed": 35,
+        "Evo Stage": 1,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 137,
+        "Badges Before Available": 3,
+        "Routes": [
+            "Fishing"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Tackle"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Bubble"
+                },
+                {
+                    "Level": 7,
+                    "Move": "Harden"
+                },
+                {
+                    "Level": 13,
+                    "Move": "Water Gun"
+                },
+                {
+                    "Level": 18,
+                    "Move": "AncientPower"
+                },
+                {
+                    "Level": 19,
+                    "Move": "Recover"
+                },
+                {
+                    "Level": 23,
+                    "Move": "Spikes"
+                },
+                {
+                    "Level": 25,
+                    "Move": "BubbleBeam"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Spike Cannon"
+                },
+                {
+                    "Level": 37,
+                    "Move": "Mirror Coat"
+                },
+                {
+                    "Level": 45,
+                    "Move": "Hydro Pump"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Frustration",
+                "Earthquake",
+                "Return",
+                "Psychic",
+                "Mud-Slap",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Sandstorm",
+                "Defense Curl",
+                "Rest",
+                "Attract"
+            ],
+            "HM": [
+                "Surf",
+                "Strength",
                 "Whirlpool"
             ],
             "Move Tutor": [
@@ -20265,6 +22665,279 @@
                 "Waterfall"
             ],
             "Move Tutor": [
+                "Ice Beam"
+            ]
+        }
+    },
+    "Lickitung": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            }
+        },
+        "HP": 90,
+        "Attack": 55,
+        "Defense": 75,
+        "Special Attack": 60,
+        "Special Defense": 75,
+        "Speed": 30,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Lickilicky",
+                "Method": "Known Move",
+                "Requirements": {
+                    "Known Move": "Rollout"
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 134,
+        "Badges Before Available": 7,
+        "Routes": [
+            "44"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Lick"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Wrap"
+                },
+                {
+                    "Level": 7,
+                    "Move": "Supersonic"
+                },
+                {
+                    "Level": 13,
+                    "Move": "Stomp"
+                },
+                {
+                    "Level": 17,
+                    "Move": "Rollout"
+                },
+                {
+                    "Level": 21,
+                    "Move": "Slam"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Curse"
+                },
+                {
+                    "Level": 28,
+                    "Move": "Disable"
+                },
+                {
+                    "Level": 32,
+                    "Move": "Body Slam"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Belly Drum"
+                },
+                {
+                    "Level": 43,
+                    "Move": "Screech"
+                }
+            ],
+            "TM": [
+                "DynamicPunch",
+                "Headbutt",
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Rock Smash",
+                "Psych Up",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Blizzard",
+                "Hyper Beam",
+                "Icy Wind",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Frustration",
+                "Iron Tail",
+                "Thunder",
+                "Earthquake",
+                "Return",
+                "Shadow Ball",
+                "Mud-Slap",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Sandstorm",
+                "Fire Blast",
+                "Defense Curl",
+                "ThunderPunch",
+                "Dream Eater",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fire Punch",
+                "Nightmare"
+            ],
+            "HM": [
+                "Cut",
+                "Surf",
+                "Strength"
+            ],
+            "Move Tutor": [
+                "Flamethrower",
+                "Thunderbolt",
+                "Ice Beam"
+            ]
+        }
+    },
+    "Lickilicky": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            }
+        },
+        "HP": 110,
+        "Attack": 85,
+        "Defense": 95,
+        "Special Attack": 80,
+        "Special Defense": 95,
+        "Speed": 50,
+        "Evo Stage": 2,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 134,
+        "Badges Before Available": 7,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Lick"
+                },
+                {
+                    "Level": 5,
+                    "Move": "Supersonic"
+                },
+                {
+                    "Level": 9,
+                    "Move": "Defense Curl"
+                },
+                {
+                    "Level": 17,
+                    "Move": "Wrap"
+                },
+                {
+                    "Level": 21,
+                    "Move": "Stomp"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Disable"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Headbutt"
+                },
+                {
+                    "Level": 33,
+                    "Move": "Rollout"
+                },
+                {
+                    "Level": 37,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 41,
+                    "Move": "Amnesia"
+                },
+                {
+                    "Level": 45,
+                    "Move": "Body Slam"
+                },
+                {
+                    "Level": 49,
+                    "Move": "Curse"
+                },
+                {
+                    "Level": 57,
+                    "Move": "Belly Drum"
+                }
+            ],
+            "TM": [
+                "DynamicPunch",
+                "Headbutt",
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Blizzard",
+                "Hyper Beam",
+                "Icy Wind",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "SolarBeam",
+                "Iron Tail",
+                "Thunder",
+                "Earthquake",
+                "Return",
+                "Dig",
+                "Shadow Ball",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Sandstorm",
+                "Fire Blast",
+                "Swift",
+                "Defense Curl",
+                "ThunderPunch",
+                "Dream Eater",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fire Punch"
+            ],
+            "HM": [
+                "Cut",
+                "Surf",
+                "Strength",
+                "Whirlpool"
+            ],
+            "Move Tutor": [
+                "Flamethrower",
+                "Thunderbolt",
                 "Ice Beam"
             ]
         }
@@ -21208,7 +23881,7 @@
                 },
                 {
                     "Level": 36,
-                    "Move": "Curse"
+                    "Move": "Screech"
                 },
                 {
                     "Level": 42,
@@ -21220,7 +23893,7 @@
                 },
                 {
                     "Level": 52,
-                    "Move": "Screech"
+                    "Move": "Curse"
                 }
             ],
             "TM": [
@@ -21693,6 +24366,10 @@
                 {
                     "Level": 43,
                     "Move": "Hydro Pump"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Dragon Dance"
                 }
             ],
             "TM": [
@@ -21815,6 +24492,10 @@
                 {
                     "Level": 51,
                     "Move": "Hydro Pump"
+                },
+                {
+                    "Level": 55,
+                    "Move": "Dragon Dance"
                 }
             ],
             "TM": [
@@ -21932,6 +24613,10 @@
                 {
                     "Level": 51,
                     "Move": "Hydro Pump"
+                },
+                {
+                    "Level": 55,
+                    "Move": "Dragon Dance"
                 }
             ],
             "TM": [
@@ -22008,7 +24693,8 @@
             "SILVER CAVE",
             "DARK CAVE VIOLET",
             "42",
-            "45"
+            "45",
+            "Trees"
         ],
         "Moves": {
             "Learned": [
@@ -22698,7 +25384,8 @@
         "Routes": [
             "MOUNT MORTAR",
             "DARK CAVE VIOLET",
-            "Gift Pokemon"
+            "Gift Pokemon",
+            "DARK CAVE BLACKTHORN"
         ],
         "Moves": {
             "Learned": [
@@ -22808,7 +25495,15 @@
         "Special Defense": 75,
         "Speed": 55,
         "Evo Stage": 2,
-        "Evolutions": [],
+        "Evolutions": [
+            {
+                "Pokemon": "Ursaluna",
+                "Method": "Known Move",
+                "Requirements": {
+                    "Known Move": "Earthquake"
+                }
+            }
+        ],
         "Legendary": "no",
         "Family": 95,
         "Badges Before Available": 4,
@@ -22895,6 +25590,134 @@
                 "Fire Punch",
                 "Fury Cutter",
                 "Play Rough",
+                "Aerial Ace",
+                "Stone Edge"
+            ],
+            "HM": [
+                "Cut",
+                "Strength"
+            ],
+            "Move Tutor": []
+        }
+    },
+    "Ursaluna": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "ground",
+                "Type 2": "normal",
+                "Combined Type": "Ground / Normal"
+            },
+            "Updated": {
+                "Type 1": "ground",
+                "Type 2": "normal",
+                "Combined Type": "Ground / Normal"
+            },
+            "Extreme": {
+                "Type 1": "ground",
+                "Type 2": "normal",
+                "Combined Type": "Ground / Normal"
+            }
+        },
+        "HP": 130,
+        "Attack": 140,
+        "Defense": 105,
+        "Special Attack": 45,
+        "Special Defense": 80,
+        "Speed": 50,
+        "Evo Stage": 3,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 95,
+        "Badges Before Available": 8,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Thief"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Leer"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Lick"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Focus Energy"
+                },
+                {
+                    "Level": 8,
+                    "Move": "Fury Swipes"
+                },
+                {
+                    "Level": 22,
+                    "Move": "Belly Drum"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Play Rough"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Slash"
+                },
+                {
+                    "Level": 38,
+                    "Move": "Scary Face"
+                },
+                {
+                    "Level": 47,
+                    "Move": "Rest"
+                },
+                {
+                    "Level": 49,
+                    "Move": "Earthquake"
+                },
+                {
+                    "Level": 58,
+                    "Move": "Thrash"
+                },
+                {
+                    "Level": 76,
+                    "Move": "Double-Edge"
+                }
+            ],
+            "TM": [
+                "DynamicPunch",
+                "Headbutt",
+                "Curse",
+                "Rollout",
+                "Roar",
+                "Toxic",
+                "Zap Cannon",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Hyper Beam",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Earthquake",
+                "Return",
+                "Dig",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "Defense Curl",
+                "ThunderPunch",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fire Punch",
                 "Aerial Ace",
                 "Stone Edge"
             ],
@@ -23137,6 +25960,129 @@
                 "Strength"
             ],
             "Move Tutor": []
+        }
+    },
+    "Mantyke": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "water",
+                "Type 2": "flying",
+                "Combined Type": "Water / Flying"
+            },
+            "Updated": {
+                "Type 1": "water",
+                "Type 2": "flying",
+                "Combined Type": "Water / Flying"
+            },
+            "Extreme": {
+                "Type 1": "water",
+                "Type 2": "flying",
+                "Combined Type": "Water / Flying"
+            }
+        },
+        "HP": 45,
+        "Attack": 20,
+        "Defense": 50,
+        "Special Attack": 60,
+        "Special Defense": 120,
+        "Speed": 50,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Mantine",
+                "Method": "Party Member",
+                "Requirements": {
+                    "Pokemon": "Remoraid"
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 97,
+        "Badges Before Available": 2,
+        "Routes": [
+            "Gift Pokemon",
+            "Fishing"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Gust"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Tackle"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Water Gun"
+                },
+                {
+                    "Level": 3,
+                    "Move": "Supersonic"
+                },
+                {
+                    "Level": 7,
+                    "Move": "BubbleBeam"
+                },
+                {
+                    "Level": 11,
+                    "Move": "Confuse Ray"
+                },
+                {
+                    "Level": 14,
+                    "Move": "Wing Attack"
+                },
+                {
+                    "Level": 16,
+                    "Move": "Headbutt"
+                },
+                {
+                    "Level": 27,
+                    "Move": "Take Down"
+                },
+                {
+                    "Level": 32,
+                    "Move": "Agility"
+                },
+                {
+                    "Level": 46,
+                    "Move": "Mirror Coat"
+                },
+                {
+                    "Level": 49,
+                    "Move": "Hydro Pump"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Toxic",
+                "Hidden Power",
+                "Blizzard",
+                "Icy Wind",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Earthquake",
+                "Return",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "Rest",
+                "Attract",
+                "Aerial Ace",
+                "Hail"
+            ],
+            "HM": [
+                "Fly",
+                "Surf",
+                "Whirlpool",
+                "Waterfall"
+            ],
+            "Move Tutor": [
+                "Ice Beam"
+            ]
         }
     },
     "Mantine": {
@@ -23410,6 +26356,10 @@
                 },
                 {
                     "Level": 1,
+                    "Move": "Quick Attack"
+                },
+                {
+                    "Level": 1,
                     "Move": "Peck"
                 },
                 {
@@ -23418,15 +26368,15 @@
                 },
                 {
                     "Level": 13,
-                    "Move": "Fury Attack"
+                    "Move": "Double Hit"
                 },
                 {
                     "Level": 21,
-                    "Move": "Tri Attack"
+                    "Move": "Aerial Ace"
                 },
                 {
                     "Level": 27,
-                    "Move": "Rage"
+                    "Move": "Agility"
                 },
                 {
                     "Level": 38,
@@ -23434,7 +26384,11 @@
                 },
                 {
                     "Level": 44,
-                    "Move": "Agility"
+                    "Move": "Flail"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Screech"
                 },
                 {
                     "Level": 56,
@@ -23444,6 +26398,7 @@
             "TM": [
                 "Curse",
                 "Toxic",
+                "Rock Smash",
                 "Hidden Power",
                 "Sunny Day",
                 "Snore",
@@ -23511,6 +26466,10 @@
                 },
                 {
                     "Level": 1,
+                    "Move": "Quick Attack"
+                },
+                {
+                    "Level": 1,
                     "Move": "Peck"
                 },
                 {
@@ -23523,14 +26482,18 @@
                 },
                 {
                     "Level": 13,
-                    "Move": "Fury Attack"
-                },
-                {
-                    "Level": 21,
                     "Move": "Rage"
                 },
                 {
+                    "Level": 21,
+                    "Move": "Aerial Ace"
+                },
+                {
                     "Level": 27,
+                    "Move": "Agility"
+                },
+                {
+                    "Level": 30,
                     "Move": "Tri Attack"
                 },
                 {
@@ -23539,7 +26502,11 @@
                 },
                 {
                     "Level": 44,
-                    "Move": "Agility"
+                    "Move": "Flail"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Screech"
                 },
                 {
                     "Level": 56,
@@ -23549,6 +26516,7 @@
             "TM": [
                 "Curse",
                 "Toxic",
+                "Rock Smash",
                 "Hidden Power",
                 "Sunny Day",
                 "Snore",
@@ -23950,9 +26918,9 @@
         "Badges Before Available": 4,
         "Routes": [
             "45",
-            "ROCK TUNNE",
             "9",
-            "10"
+            "10",
+            "ROCK TUNNEL"
         ],
         "Moves": {
             "Learned": [
@@ -24890,6 +27858,116 @@
             ]
         }
     },
+    "Slugma": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "fire",
+                "Type 2": null,
+                "Combined Type": "Fire"
+            },
+            "Updated": {
+                "Type 1": "fire",
+                "Type 2": null,
+                "Combined Type": "Fire"
+            },
+            "Extreme": {
+                "Type 1": "fire",
+                "Type 2": null,
+                "Combined Type": "Fire"
+            }
+        },
+        "HP": 40,
+        "Attack": 40,
+        "Defense": 40,
+        "Special Attack": 70,
+        "Special Defense": 40,
+        "Speed": 20,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Magcargo",
+                "Method": "Level",
+                "Requirements": {
+                    "Level": 22
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 106,
+        "Badges Before Available": 3,
+        "Routes": [
+            "BURNED TOWER"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Smog"
+                },
+                {
+                    "Level": 8,
+                    "Move": "Ember"
+                },
+                {
+                    "Level": 13,
+                    "Move": "Rock Throw"
+                },
+                {
+                    "Level": 18,
+                    "Move": "Harden"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Flame Wheel"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Amnesia"
+                },
+                {
+                    "Level": 36,
+                    "Move": "Flamethrower"
+                },
+                {
+                    "Level": 41,
+                    "Move": "Rock Slide"
+                },
+                {
+                    "Level": 46,
+                    "Move": "Body Slam"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Fire Blast"
+                }
+            ],
+            "TM": [
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Protect",
+                "Endure",
+                "Frustration",
+                "Return",
+                "Mud-Slap",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Fire Blast",
+                "Defense Curl",
+                "Rest",
+                "Attract"
+            ],
+            "HM": [],
+            "Move Tutor": [
+                "Flamethrower"
+            ]
+        }
+    },
     "Magcargo": {
         "Types": {
             "Faithful": {
@@ -24920,7 +27998,6 @@
         "Family": 106,
         "Badges Before Available": 3,
         "Routes": [
-            "BURNED TOWER",
             "16",
             "17",
             "18"
@@ -25034,6 +28111,13 @@
                 "Method": "Item",
                 "Requirements": {
                     "Item": "Razor Claw"
+                }
+            },
+            {
+                "Pokemon": "Sneasler",
+                "Method": "Item",
+                "Requirements": {
+                    "Item": "Poison Barb"
                 }
             }
         ],
@@ -25263,6 +28347,158 @@
             "Move Tutor": [
                 "Ice Beam"
             ]
+        }
+    },
+    "Sneasler": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "fighting",
+                "Type 2": "poison",
+                "Combined Type": "Fighting / Poison"
+            },
+            "Updated": {
+                "Type 1": "fighting",
+                "Type 2": "poison",
+                "Combined Type": "Fighting / Poison"
+            },
+            "Extreme": {
+                "Type 1": "ice",
+                "Type 2": "poison",
+                "Combined Type": "Ice / Poison"
+            }
+        },
+        "HP": 80,
+        "Attack": 130,
+        "Defense": 60,
+        "Special Attack": 40,
+        "Special Defense": 80,
+        "Speed": 120,
+        "Evo Stage": 2,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 107,
+        "Badges Before Available": 4,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Cross Poison"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Scratch"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Leer"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Bite"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Rock Smash"
+                },
+                {
+                    "Level": 8,
+                    "Move": "Quick Attack"
+                },
+                {
+                    "Level": 10,
+                    "Move": "Faint Attack"
+                },
+                {
+                    "Level": 14,
+                    "Move": "Low Kick"
+                },
+                {
+                    "Level": 16,
+                    "Move": "Fury Swipes"
+                },
+                {
+                    "Level": 20,
+                    "Move": "Agility"
+                },
+                {
+                    "Level": 22,
+                    "Move": "Metal Claw"
+                },
+                {
+                    "Level": 25,
+                    "Move": "Focus Energy"
+                },
+                {
+                    "Level": 28,
+                    "Move": "Cross Poison"
+                },
+                {
+                    "Level": 32,
+                    "Move": "Screech"
+                },
+                {
+                    "Level": 35,
+                    "Move": "Slash"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Swords Dance"
+                },
+                {
+                    "Level": 44,
+                    "Move": "Beat Up"
+                },
+                {
+                    "Level": 47,
+                    "Move": "Cross Chop"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Sludge Bomb"
+                }
+            ],
+            "TM": [
+                "DynamicPunch",
+                "Headbutt",
+                "Curse",
+                "Toxic",
+                "Rock Smash",
+                "Psych Up",
+                "Hidden Power",
+                "Sunny Day",
+                "Snore",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "Iron Tail",
+                "Return",
+                "Dig",
+                "Shadow Ball",
+                "Mud-Slap",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Sludge Bomb",
+                "Swift",
+                "Defense Curl",
+                "Dream Eater",
+                "Detect",
+                "Rest",
+                "Attract",
+                "Thief",
+                "Fire Punch",
+                "Fury Cutter",
+                "Aerial Ace"
+            ],
+            "HM": [
+                "Cut",
+                "Surf",
+                "Strength",
+                "Whirlpool"
+            ],
+            "Move Tutor": []
         }
     },
     "Misdreavus": {
@@ -25660,7 +28896,15 @@
         "Special Defense": 95,
         "Speed": 60,
         "Evo Stage": 2,
-        "Evolutions": [],
+        "Evolutions": [
+            {
+                "Pokemon": "Porygon-Z",
+                "Method": "Item",
+                "Requirements": {
+                    "Item": "Data Chip"
+                }
+            }
+        ],
         "Legendary": "no",
         "Family": 109,
         "Badges Before Available": 5,
@@ -25748,6 +28992,136 @@
                 "Rest",
                 "Thief",
                 "Nightmare"
+            ],
+            "HM": [
+                "Flash"
+            ],
+            "Move Tutor": [
+                "Thunderbolt",
+                "Ice Beam"
+            ]
+        }
+    },
+    "Porygon-Z": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "electric",
+                "Type 2": "psychic",
+                "Combined Type": "Electric / Psychic"
+            }
+        },
+        "HP": 85,
+        "Attack": 80,
+        "Defense": 70,
+        "Special Attack": 135,
+        "Special Defense": 75,
+        "Speed": 90,
+        "Evo Stage": 3,
+        "Evolutions": [],
+        "Legendary": "no",
+        "Family": 109,
+        "Badges Before Available": 8,
+        "Routes": [],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Tackle"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Conversion"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Nasty Plot"
+                },
+                {
+                    "Level": 7,
+                    "Move": "Psybeam"
+                },
+                {
+                    "Level": 12,
+                    "Move": "Agility"
+                },
+                {
+                    "Level": 18,
+                    "Move": "Recover"
+                },
+                {
+                    "Level": 23,
+                    "Move": "Growth"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Aurora Beam"
+                },
+                {
+                    "Level": 34,
+                    "Move": "Pain Split"
+                },
+                {
+                    "Level": 40,
+                    "Move": "Barrier"
+                },
+                {
+                    "Level": 45,
+                    "Move": "Thunderbolt"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Tri Attack"
+                },
+                {
+                    "Level": 56,
+                    "Move": "Mirror Coat"
+                },
+                {
+                    "Level": 62,
+                    "Move": "Zap Cannon"
+                },
+                {
+                    "Level": 67,
+                    "Move": "Psychic"
+                }
+            ],
+            "TM": [
+                "Curse",
+                "Toxic",
+                "Zap Cannon",
+                "Hidden Power",
+                "Sunny Day",
+                "Blizzard",
+                "Hyper Beam",
+                "Icy Wind",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "SolarBeam",
+                "Iron Tail",
+                "Thunder",
+                "Return",
+                "Psychic",
+                "Shadow Ball",
+                "Double Team",
+                "Swagger",
+                "Sleep Talk",
+                "Swift",
+                "Defense Curl",
+                "Dream Eater",
+                "Rest",
+                "Thief",
+                "Aerial Ace"
             ],
             "HM": [
                 "Flash"
@@ -26686,8 +30060,12 @@
                     "Move": "Supersonic"
                 },
                 {
-                    "Level": 29,
+                    "Level": 27,
                     "Move": "AncientPower"
+                },
+                {
+                    "Level": 31,
+                    "Move": "Dragon Claw"
                 },
                 {
                     "Level": 36,
@@ -26698,7 +30076,7 @@
                     "Move": "Rock Slide"
                 },
                 {
-                    "Level": 43,
+                    "Level": 45,
                     "Move": "Sky Attack"
                 },
                 {
@@ -26740,6 +30118,140 @@
             ],
             "Move Tutor": [
                 "Flamethrower"
+            ]
+        }
+    },
+    "Munchlax": {
+        "Types": {
+            "Faithful": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Updated": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            },
+            "Extreme": {
+                "Type 1": "normal",
+                "Type 2": null,
+                "Combined Type": "Normal"
+            }
+        },
+        "HP": 135,
+        "Attack": 85,
+        "Defense": 45,
+        "Special Attack": 40,
+        "Special Defense": 85,
+        "Speed": 5,
+        "Evo Stage": 1,
+        "Evolutions": [
+            {
+                "Pokemon": "Snorlax",
+                "Method": "Friendship",
+                "Requirements": {
+                    "Friendship": 220
+                }
+            }
+        ],
+        "Legendary": "no",
+        "Family": 115,
+        "Badges Before Available": 7,
+        "Routes": [
+            "44"
+        ],
+        "Moves": {
+            "Learned": [
+                {
+                    "Level": 1,
+                    "Move": "Defense Curl"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Tackle"
+                },
+                {
+                    "Level": 5,
+                    "Move": "Sweet Kiss"
+                },
+                {
+                    "Level": 8,
+                    "Move": "Headbutt"
+                },
+                {
+                    "Level": 15,
+                    "Move": "Lick"
+                },
+                {
+                    "Level": 22,
+                    "Move": "Belly Drum"
+                },
+                {
+                    "Level": 29,
+                    "Move": "Amnesia"
+                },
+                {
+                    "Level": 36,
+                    "Move": "Rest"
+                },
+                {
+                    "Level": 36,
+                    "Move": "Snore"
+                },
+                {
+                    "Level": 43,
+                    "Move": "Body Slam"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Rollout"
+                },
+                {
+                    "Level": 57,
+                    "Move": "Double-Edge"
+                }
+            ],
+            "TM": [
+                "Headbutt",
+                "Curse",
+                "Rollout",
+                "Toxic",
+                "Rock Smash",
+                "Hidden Power",
+                "Sunny Day",
+                "Blizzard",
+                "Icy Wind",
+                "Protect",
+                "Rain Dance",
+                "Endure",
+                "SolarBeam",
+                "Thunder",
+                "Earthquake",
+                "Return",
+                "Psychic",
+                "Shadow Ball",
+                "Double Team",
+                "Ice Punch",
+                "Swagger",
+                "Sleep Talk",
+                "Sandstorm",
+                "Fire Blast",
+                "Defense Curl",
+                "ThunderPunch",
+                "Rest",
+                "Attract",
+                "Fire Punch"
+            ],
+            "HM": [
+                "Surf",
+                "Strength",
+                "Whirlpool"
+            ],
+            "Move Tutor": [
+                "Flamethrower",
+                "Thunderbolt",
+                "Ice Beam"
             ]
         }
     },
@@ -26816,7 +30328,7 @@
                 },
                 {
                     "Level": 57,
-                    "Move": "Hyper Beam"
+                    "Move": "Double-Edge"
                 }
             ],
             "TM": [
@@ -27532,7 +31044,7 @@
                 },
                 {
                     "Level": 1,
-                    "Move": "Scratch"
+                    "Move": "Dragon Claw"
                 },
                 {
                     "Level": 1,
@@ -27573,6 +31085,10 @@
                 {
                     "Level": 52,
                     "Move": "Fire Blast"
+                },
+                {
+                    "Level": 58,
+                    "Move": "Dragon Dance"
                 },
                 {
                     "Level": 64,
@@ -28761,7 +32277,6 @@
         "Routes": [
             "DRAGONS DEN",
             "Gift Pokemon",
-            "Game Corner",
             "Fishing"
         ],
         "Moves": {
@@ -28805,6 +32320,10 @@
                 {
                     "Level": 45,
                     "Move": "Outrage"
+                },
+                {
+                    "Level": 50,
+                    "Move": "Dragon Dance"
                 },
                 {
                     "Level": 54,
@@ -28935,6 +32454,10 @@
                     "Move": "Outrage"
                 },
                 {
+                    "Level": 60,
+                    "Move": "Dragon Dance"
+                },
+                {
                     "Level": 65,
                     "Move": "Hyper Beam"
                 }
@@ -29025,6 +32548,10 @@
                     "Move": "Wrap"
                 },
                 {
+                    "Level": 1,
+                    "Move": "Dragon Claw"
+                },
+                {
                     "Level": 15,
                     "Move": "Twister"
                 },
@@ -29055,6 +32582,10 @@
                 {
                     "Level": 56,
                     "Move": "Outrage"
+                },
+                {
+                    "Level": 60,
+                    "Move": "Dragon Dance"
                 },
                 {
                     "Level": 65,
@@ -29414,6 +32945,10 @@
                 {
                     "Level": 1,
                     "Move": "Sandstorm"
+                },
+                {
+                    "Level": 1,
+                    "Move": "Dragon Claw"
                 },
                 {
                     "Level": 15,
